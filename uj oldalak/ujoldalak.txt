@@ -1,0 +1,335 @@
+Oldal információk
+
+
+Tartalomszolgáltatási Kódex
+
+A(z) MAXIMONT Ipari, Szerelő és Szolgáltató Kft. a Magyar Tartalomszolgáltatók Egyesületének Tartalomszolgáltatási és Etikai Kódexét magára nézve kötelezőnek ismeri el.
+
+ 
+
+A honlappal kapcsolatos észrevételek
+
+A(z) maximont.hu informatikai hátterét a pchome.hu felügyeli.
+
+Az oldal esetleges hibás működésével kapcsolatos észrevételeit az info@pchome.hu címre küldje.
+
+A weboldal tartalmával kapcsolatos észrevételeit az Impresszumban található címre küldje.
+
+Köszönjük, hogy meglátogatta weboldalunkat!
+
+
+Adatkezelési tájékoztató
+
+
+A személyes adatok kezelésével összefüggő tevékenységeinket az új Európai Uniós általános adatvédelmi rendeletben (GDPR: General Data Protection Regulation) kötelezően előírt és alkalmazandó szabályok tekintetében felülvizsgáltuk és elkötelezettek vagyunk aziránt, hogy az abban, valamint a hazai hatályos jogszabályokban meghatározott követelményeknek megfelelően végezzük.
+
+
+Az Adatkezelő adatai, elérhetősége
+A weboldal üzemeltetője, a weboldalon megadott személyes adatok kezelője (a továbbiakban: Adatkezelő):	Maximont Kft.
+Elérhetőségeink:
+Postai címünk:	H-1116 Budapest, Hunyadi János út 162. B. ép. 5. em.
+Email címünk:	info@maximont.hu
+Elkötelezettek vagyunk a weboldalt felkereső látogatóink, ügyfeleink, partnereink és minden érintett személyes adatainak védelmében egyaránt, kiemelten fontosnak tartjuk információs önrendelkezési jogaik tiszteletben tartását.
+
+A személyes adatokat bizalmasan kezeljük és megteszünk minden olyan biztonsági, technikai és szervezési intézkedést, amely a személyes adatok biztonságát garantálja.
+
+Amennyiben olyan kérdése merül fel, amely jelen adatkezelési tájékoztatónk alapján nem egyértelmű, kérjük, hogy vegye fel a kapcsolatot velünk fenti elérhetőségeinken! Törekszünk arra, hogy minél gyorsabban válaszoljunk Önnek, viszont amennyiben kérdése megfelelő megválaszolása több időt vesz igénybe, akkor legfeljebb 15 napon belül vállaljuk annak megválaszolását.
+
+Bármikor kérhet tájékoztatást személyes adatai kezelésével kapcsolatban írásban (emailben, illetve postai címünkre megküldött levélben) vagy szóban (telefonon). Felhívjuk a figyelmét, hogy telefonon történő megkeresése esetén – amennyiben adatkezeléssel kapcsolatos igénye indokolja (pl.: adatainak törlését kéri) –, akkor azonosítanunk kell abból a célból, hogy jogosult-e a kérésre, mielőtt teljesítjük azt. Ha az azonosítás nem lehetséges, akkor kizárólag általános tájékoztatást adhatunk az adatkezeléssel kapcsolatban. Emiatt javasoljuk, hogy kérdését vagy igényét lehetőleg írásban jelezze.
+
+
+Alkalmazott jogszabályok
+Kötelezettséget vállalunk arra, hogy a személyes adatok kezelését a mindenkori hatályos, különösen pedig az alábbiakban felsorolt jogszabályi előírásoknak megfelelően végezzük:
+
+az Európai Parlament és a Tanács (EU) 2016/679 rendelete (2016. április 27.) a természetes személyeknek a személyes adatok kezelése tekintetében történő védelméről és az ilyen adatok szabad áramlásáról, valamint a 95/46/EK rendelet hatályon kívül helyezés (általános adatvédelmi rendelet), vagy más néven GDPR: General Data Protection Regulation;
+2011. évi CXII. törvény (Infotv.) az információs önrendelkezési jogról és információszabadságról.
+Panaszkezelés és további jogérvényesítési lehetőségek
+Mindent tőlünk telhetőt megteszünk, hogy a személyes adatok kezelése a jogszabályoknak megfelelően történjék. Amennyiben úgy érzi, hogy nem feleltünk meg ennek vagy bármilyen kérdése merülne fel ezzel kapcsolatban, akkor kérjük, hogy jelezze Nekünk fenti elérhetőségeinken.
+
+Személyes adatai védelméhez fűződő jogai megsértése esetén további jogorvoslati lehetőségért – amennyiben az Adatkezelő az Ön jelzése ellenére sem szünteti meg jogsértő magatartását – a Nemzeti Adatvédelmi és Információszabadság Hatósághoz fordulhat, alábbi elérhetőségein:
+
+Hivatalos név:	Nemzeti Adatvédelmi és Információszabadság Hatóság (NAIH)
+Postai cím:	1125 Budapest, Szilágyi Erzsébet fasor 22/c.
+Telefonszám:	+3613911400
+Email:	ugyfelszolgalat@naih.hu
+Weboldal:	www.naih.hu
+
+A weboldalon kezelt adatok
+Weboldalunk nyilvános tartalmát bárki – személyes adatai megadása nélkül – megtekintheti, az nem kötődik regisztrációhoz vagy bejelentkezéshez.
+
+A weboldal meglátogatásával, használatával összefüggésben az alábbiakban felsorolt adatokat kezeljük a jelen tájékoztatóban megfogalmazott célból és ideig, továbbá az adatkezeléshez fűződő jogai érvényesítését a következők szerint biztosítjuk:
+
+
+Sütik (cookie) kezelése
+Mi a süti?
+A süti (cookie) a weboldalunk megnyitása és használata során az Ön által erre, az internet elérésére használt készülékén (számítógép, okostelefon) elhelyezett szöveges fájl, amely jellemzően a webszerver és az Ön készüléke közötti kapcsolatra vagy a weboldal működésére vonatkozó információkat tartalmaz (például úgynevezett munkamenet vagy session azonosítót, amely egy betűkből, számokból és egyéb írásjelekből álló egyedi karaktersorozat; a weboldal Ön által történő megnyitásának, felkeresésének időpontját, stb.), s amelynek tartalmát alkalmanként – amíg Ön a weboldalunkat böngészi vagy amikor később újból meglátogatja – a webszerver visszaolvassa onnan.
+
+A süti tartalmának segítségével képes a weboldal (szerver) a felhasználói élményt javítani, illetve a weboldalon nyújtott szolgáltatásokat megvalósítani. Amikor például egy webáruházban vásárol, általában ilyen sütik alkalmazásával képes a webáruház megkülönböztetni egymástól és kezelni a folyamatban lévő vásárlásokat (pl.: a kosár aktuális tartalmát). Ha vásárlás közben esetleg megszakad az internetkapcsolata, a weboldal a korábban letárolt süti alapján tudja azt, hogy milyen terméket tett be a kosarába, melyik terméket kereste, s amennyiben helyreállt a kapcsolat, folytatni tudja a vásárlást ott, ahol éppen abbahagyta.
+
+Az adatkezelés célja
+A weboldalunkra látogató felhasználók azonosítása, egymástól való megkülönböztetése, illetve a felhasználók aktuális munkamenetének azonosítása, az annak során megadott adatok tárolása, az adatvesztés megakadályozása.
+
+A kezelt adatok köre
+A weboldalunkon alkalmazott sütik a weboldal működését támogató, úgynevezett funkcionális sütik, amelyek a weboldal felkeresésének időpontját, a munkamenet azonosítót és a munkamenetre vonatkozó egyéb, a weboldal programkódja által értelmezhető információkat (szám- és karaktersorok) tartalmaznak.
+
+A funkcionális sütikben tárolt információkat nem továbbítjuk harmadik fél számára.
+
+Az adatkezelés időtartama
+A weboldalunkon alkalmazott funkcionális sütik egy részének érvényessége lejár, amint Ön a weboldalt elhagyja, illetve bezárja a böngésző programjában oldalunk. Néhány további funkcionális süti élettartama ennél hosszabb (180 nap), e sütik tartalmához weboldalunk viszont kizárólag akkor férhet hozzá, ha Ön újra felkeresi weboldalunkat ugyanarról a készülékről és ezeket a sütiket időközben nem törölte le arról.
+
+Jogérvényesítés
+A legtöbb internet böngésző program automatikusan engedélyezi a sütik használatát. Ön viszont ezt a beállítást bármikor megváltoztathatja, tilthatja és törölheti is a sütiket. A készülékén tárolt sütik tartalmához bármikor hozzáférhet, azt megismerheti, megnézheti.
+
+A sütik kezelésére, használatuk letiltására vagy törlésére az ismert internet böngésző programoknak általában a beállításaik között, jellemzően a biztonság, adatvédelem vagy adatvédelmi beállítások elnevezésű almenüben, süti vagy cookie néven van lehetősége.
+
+Felhívjuk a figyelmét arra, hogy amennyiben letiltja vagy nem fogadja el a sütik használatát, akkor a weboldal használata során bizonyos funkciók működése megváltozik, illetve nem lesz elérhető az Ön számára.
+
+További információkat a sütik kezeléséről az adott program súgójában, illetve a következő hivatkozásokon, a program nevére kattintva találhat: Internet Explorer, Chrome, Mozilla Firefox, Edge.
+
+
+Google Analytics szolgáltatás
+Weboldalunk látogatottságának, forgalmi adatainak, illetve teljesítményének elemzése, mérése céljából igénybe vesszük a Google Analytics szolgáltatást. A weboldalról összegyűjtött információk a Google számára automatikusan továbbításra kerülnek, viszont ezek nem tartalmaznak (nem is tartalmazhatnak!) személyes adatokat. Az összegyűjtött és továbbításra kerülő információk a weboldal látogatóinak beazonosítására nem, csupán a munkamenetek egymástól történő megkülönböztetésére alkalmas statisztikai adatok. A Google Analytics adatkezeléséről további információkat ide kattintva olvashat.
+
+Az adatkezelés célja
+A weboldal teljesítményének mérése, a használatára vonatkozó statisztikák készítése érdekében a weboldalt felkereső látogatók, illetve munkameneteik egymástól való megkülönböztetése.
+
+A kezelt adatok köre
+A Google Analytics szolgáltatás a weboldal teljesítményének mérésére, a használatára vonatkozó statisztikák készítéséhez sütiket használ, amelyek a szolgáltatás által értelmezhető információkat (betűkből, számokból és egyéb írásjelekből álló egyedi karaktersorokat) tartalmaznak.
+
+Az adatkezelés időtartama
+A Google Analytics szolgáltatás által alkalmazott sütik érvényessége többféle lehet. Vannak olyan sütik, amelyek érvényessége lejár, amikor Ön bezárja az oldalt az internet böngésző programjában, illetve van néhány olyan is, amelynek az érvényessége ennél is rövidebb (1 perc) vagy esetleg lényegesen hosszabb (pl.: 24 óra vagy például 2 év). Ugyanakkor e hosszabb időre érvényes sütik tartalmához weboldalunk – és ezen keresztül a Google Analytics szolgáltatás is – kizárólag akkor férhet hozzá, ha Ön újra felkeresi weboldalunkat ugyanarról a készülékről és ezeket a sütiket időközben nem törölte le arról.
+
+Jogérvényesítés
+Amennyiben nem szeretné, hogy a Google Analytics szolgáltatás az Ön weboldal látogatásáról adatokat gyűjtsön, lehetősége van azt megtiltani az erre a célra használható program telepítésével és használatával. A Google Analytics adatgyűjtését letiltó böngésző bővítményről további információkat ide kattintva olvashat, letölteni, illetve telepíteni innen tudja.
+
+A Google Analytics által alkalmazott sütik használatát – minden további sütivel együtt – szintén letilthatja. A készülékén tárolt sütik tartalmához bármikor hozzáférhet, azt megismerheti, megnézheti és törölheti is.
+
+
+Facebook Pixel (Facebook képpont)
+A Facebook Pixel olyan kód, amely segítségével a weboldal látogatóinak személyre szabott ajánlatokat, hirdetéseket jeleníthet meg a Facebook felületén a weboldal tulajdonosa a Facebook marketing szolgáltatás igénybe vételével. A Facebook e remarketing követőkód használatával képes hatékonyan, az érdeklődők (célközönség) számára célzott reklámokat megjeleníteni, s emellett a weboldal látogatóiról statisztikai adatokat szolgáltatni a weboldal tulajdonosa számára. A Facebook Pixel a működéséhez sütiket is használ.
+
+A Facebook adatkezelésével, süti kezelésével és a Facebook Pixel alkalmazásával kapcsolatban további információkat itt találhat:
+
+https://www.facebook.com/about/privacy
+https://www.facebook.com/policies/cookies/
+
+Az adatkezelés célja
+A weboldalt felkereső látogatók, illetve munkameneteik egymástól való megkülönböztetése, számukra személyre szabott ajánlatok és hirdetések megjelenítése Facebook oldalukon.
+
+A kezelt adatok köre
+A Facebook Pixel által alkalmazott sütik a szolgáltatás által értelmezhető információkat (betűkből, számokból és egyéb írásjelekből álló egyedi karaktersorokat) tartalmaznak.
+
+Az adatkezelés időtartama
+A Facebook Pixel által alkalmazott sütik érvényessége általában 90-120 perc. A sütik tartalmához weboldalunk – és ezen keresztül a Facebook szolgáltatás is – kizárólag akkor férhet hozzá, ha Ön újra felkeresi weboldalunkat ugyanarról a készülékről és ezeket a sütiket időközben nem törölte le arról.
+
+Jogérvényesítés
+A Facebook Pixel által alkalmazott sütik használatát – minden további sütivel együtt – szintén letilthatja. A készülékén tárolt sütik tartalmához bármikor hozzáférhet, azt megismerheti, megnézheti és törölheti is.
+
+
+Kapcsolatfelvétel céljából kezelt adatok
+Weboldalunkon megtalálható elérhetőségeink bármelyikén, valamint az erre szolgáló üzenetküldő űrlapján keresztül egyaránt felveheti Velünk a kapcsolatot. A kapcsolatfelvétel során megadott személyes adatait kizárólag az Önnel való kapcsolattartásra használjuk, azokat nem továbbítjuk.
+
+Az adatkezelés célja
+Az érdeklődőkkel történő kapcsolatfelvétel.
+
+Az adatkezelés jogalapja
+Érdeklődés, tájékoztatás kérése esetén önkéntes hozzájáruláson alapul az adatkezelés az EU általános adatvédelmi rendelete (GDPR) és az információs önrendelkezési jogról és információszabadságról szóló 2011. évi CXII. törvény (Infotv.) alapján.
+
+A kezelt adatok köre
+A kapcsolatfelvételi üzenetküldő űrlapon történő üzenetküldés esetén az alábbi adatait kezeljük:
+
+név,
+email cím,
+telefonszám.
+A kapcsolatfelvétel bármely más elérhetőségünkön történő kezdeményezése esetén pedig az alábbi adatok közül az Ön által önkéntesen megadottakat kezeljük:
+
+név,
+email cím,
+telefonszám,
+cím (postacím).
+Az adatkezelés időtartama
+Megadott személyes adatait a kapcsolatfelvétel jellegétől függően különböző ideig kezeljük.
+
+A szükséges tájékoztatás megadását követően nem őrizzük tovább, kivéve, ha az eseti jellegű kapcsolatfelvétel tárgyában jogszerűen igény érvényesíthető, abban az esetben annak igazolhatósága céljából legfeljebb 5 évig megőrizhetjük.
+
+Jogérvényesítés
+Adatai kezeléséről bármikor kérhet tájékoztatást fenti elérhetőségeinken.
+
+Szintén bármikor kérheti adatai helyesbítését, amennyiben azt tapasztalja, hogy például hibásan adta meg vagy tévesen, illetve hiányosan rögzítettük azokat.
+
+Adatai törlését is kérheti, s ha annak nincs jogszabályi akadálya, akkor kérésének haladéktalanul eleget teszünk (ellenkező esetben pedig tájékoztatjuk a törlés megtagadásának indokáról).
+
+Kik ismerhetik meg az adatokat?
+Az Ön által megadott adatok megismerésére kizárólag munkatársaink jogosultak.
+
+
+Megrendelés során megadott adatok kezelése
+Weboldalunkon lehetőség van szolgáltatásainkat megrendelni. Megrendelőink magánszemélyek és jogi személyek (cégek, vállalkozások, intézmények) egyaránt lehetnek, s mivel a céges kapcsolattartói adatok is tartalmazhatnak olyan, a természetes személy azonosítására alkalmas információkat (pl.: email cím előtagjában a név), amelyek személyes adatnak minősülnek, az adatkezelés biztonságáról és jogszerűségéről ezek esetében szintén gondoskodunk.
+
+Az adatkezelés célja
+A megrendelés teljesítése, szolgáltatás biztosítása, ügyfél kapcsolattartás.
+
+Az adatkezelés jogalapja
+Önkéntes hozzájáruláson az EU általános adatvédelmi rendelete (GDPR) és az információs önrendelkezési jogról és információszabadságról szóló 2011. évi CXII. törvény (Infotv.), jogszabály alapján az elektronikus kereskedelmi szolgáltatások, valamint az információs társadalommal összefüggő szolgáltatások egyes kérdéseiről szóló 2001. évi CVIII. törvény, a Polgári Törvénykönyvről szóló 2013. évi V. törvény, az adózás rendjéről szóló 2017. évi CL. törvény, valamint a számvitelről szóló 2000. évi C. törvények előírásain alapul az adatkezelés.
+
+A kezelt adatok köre
+A megrendelők, ügyfelek beazonosításához, a velük történő kapcsolattartáshoz, a szerződés jogszerűségének igazolásához, továbbá a számlák- és egyéb pénzügyi bizonylatok kiállításához szükséges adatok közül az alábbi adatok:
+
+név (megrendelő vagy kapcsolattartója, aláírásra jogosult képviselője neve),
+cím (székhely, számlázási, postai cím),
+adószám,
+email cím,
+telefonszám.
+Az adatkezelés időtartama
+A szolgáltatás teljesítéséhez kapcsolódó pénzügyi bizonylatok (pl.: számlák) megőrzési ideje az adóügyi önellenőrzés biztosíthatósága érdekében legfeljebb 8 év. Ennek elteltével töröljük, illetve leselejtezzük és megsemmisítjük a bizonylatokat.
+
+Jogérvényesítés
+Adatai kezeléséről bármikor kérhet tájékoztatást fenti elérhetőségeinken.
+
+Szintén bármikor kérheti adatai helyesbítését, amennyiben azt tapasztalja, hogy például hibásan adta meg vagy tévesen, illetve hiányosan rögzítettük azokat.
+
+Adatai törlését is kérheti, s ha annak nincs jogszabályi akadálya, akkor kérésének haladéktalanul eleget teszünk (ellenkező esetben pedig tájékoztatjuk a törlés megtagadásának indokáról).
+
+Az adatok továbbítása:
+A szolgáltatás teljesítéséhez kapcsolódó pénzügyi bizonylatokat (számlák) könyvelési szolgáltatást végző szerződött partnerünk számára adatfeldolgozás céljából átadjuk, azok tartalmáról a Nemzeti Adó- és Vámhivatal felé jogszabályi kötelezettség teljesítése céljából továbbítjuk a – számlákon szereplő – adatokat.
+
+Kik ismerhetik meg az adatokat?
+A megrendelés során megadott személyes adatok megismerésére kizárólag munkatársaink jogosultak. A szolgáltatás teljesítéséhez kapcsolódó pénzügyi bizonylatok (számlák) tartalmát az adatfeldolgozásban érintett szerződött partnerünk, valamint jogszabályi előírás alapján eljáró közigazgatási szervek (pl.: a Nemzeti Adó- és Vámhivatal) szintén megismerhetik.
+
+
+Adatfeldolgozás
+Weboldalunk működésének informatikai hátterét szerződéses szolgáltató partnerünk biztosítja. A weboldalon kezelt adatok tárolása az Európai Unió területén, szerződött partnerünknél történik.
+
+Az adatfeldolgozó megnevezése:	Hetzner Online GmbH
+Az adatfeldolgozó székhelye:	Industriestr. 25 91710 Gunzenhausen, Germany
+Az adatfeldolgozó telefonszáma:	+49 (0)9831 505-0
+Az adatfeldolgozó e-mail címe:	info@hetzner.com
+
+Az adatkezelés biztonsága
+Az általunk kezelt személyes adatok biztonsága érdekében megteszünk minden olyan technikai és szervezési intézkedést, amely szükséges ahhoz, hogy az adatok védettek legyenek a véletlen törlés (megsemmisülés), a jogosulatlan felhasználás vagy módosítás ellen. Az informatikai rendszereinkben kezelt adatokhoz a hozzáférést jogosultsági rendszer alkalmazásával, kizárólag munkatársaink számára engedélyezzük.
+
+Fentiekkel gondoskodunk arról, hogy a kezelt adatokhoz illetéktelen személy ne férhessen hozzá, ne hozhassa nyilvánosságra, ne továbbíthassa, valamint ne módosíthassa vagy törölhesse azokat.
+
+
+Az adatok továbbítása
+Személyes adatait azok megismerésére jogosultsággal nem rendelkezők számára nem adjuk át, harmadik félnek kizárólag abban az esetben továbbítjuk, ha Ön ehhez előzetesen hozzájárulását adta. Kivételt képez ez alól, ha az adatok továbbítását jogszabály előírja kötelezően számunkra, így például a szerződések, illetve szolgáltatások teljesítéséhez kapcsolódó pénzügyi bizonylatok tartalmáról a Nemzeti Adó- és Vámhivatal felé továbbítjuk a – számlákon szereplő – adatokat, egy esetleges hatósági vizsgálat során pedig az eljáró szerv (pl.: rendőrség, ügyészség, bíróság, stb.) hivatalos megkeresésére a megkeresés céljából szükséges adatokat kötelesek vagyunk átadni. Ehhez az Ön külön hozzájárulása nem szükséges, mivel ez törvényben meghatározott feladatunk.
+
+
+Az Adatkezelési tájékoztató felülvizsgálata és elérhetősége
+Fenntartjuk a jogot jelen tájékoztató felülvizsgálatára és szükség szerinti módosítására, amely indokolt lehet a vonatkozó jogszabályok vagy adatkezelési tevékenységünk, az arra alkalmazott technológia megváltozása esetén egyaránt. Amennyiben a módosítás az önkéntes hozzájárulása alapján kezelt személyes adatait is érinti, akkor erről haladéktalanul tájékoztatjuk, s személyes adatai további kezelését felfüggesztjük mindaddig, amíg ahhoz nem járul hozzá újra.
+
+A mindenkori hatályos Adatkezelési tájékoztató elérhető mindig itt, a weboldalon nyilvánosan közzé téve.
+
+
+
+
+
+
+
+
+Impresszum
+
+Cégnév:	Maximont Kft.
+Cím:	H-1116 Budapest, Hunyadi János út 162. B. ép. 5. em.
+Levelezési cím:	H-1116 Budapest, Hunyadi János út 162. B. ép. 5. em.
+Email cím:	info@maximont.hu
+Tárhelyszolgáltató:	Hetzner Online GmbH
+Címe:	Industriestr. 25, 91710 Gunzenhausen, Deutschland
+Email címe:	support@hetzner.com
+
+
+Visszaélés-bejelentés
+
+
+Tájékoztató
+Visszaélés-bejelentés / Tájékoztató
+Tisztelt Bejelentő!
+
+Ön egy olyan folyamat részese, amely lehetővé teszi, hogy a munkahelyi visszaélésekről biztonságosan és felelősséggel számoljon be. Az alábbiakban tájékoztatjuk Önt a visszaélés-bejelentések kezelésével kapcsolatos eljárásról.
+
+1. A Bejelentő Védelme
+
+A bejelentőket semmiféle hátrányos megkülönböztetés vagy hátrányos jogkövetkezmény nem érheti a bejelentés miatt.
+A bejelentőt akkor sem érheti hátrány, ha az általa jóhiszeműen tett bejelentés a vizsgálat során megalapozatlannak bizonyul.
+Ha nyilvánvalóvá vált, hogy a bejelentő rosszhiszeműen, valótlan adatot vagy információt közölt és
+a) ezzel bűncselekmény vagy szabálysértés elkövetésére utaló körülmény merül fel, személyes adatait az eljárás lefolytatására jogosult szerv vagy személy részére át kell adni,
+
+b) alappal valószínűsíthető, hogy másnak jogellenes kárt vagy egyéb jogsérelmet okozott, személyes adatait az eljárás kezdeményezésére, illetve lefolytatására jogosult szervnek vagy személynek kérelmére át kell adni.
+
+2. A Bejelentés Kezelése
+
+A bejelentéseket egy független, társasági hierarchiától elszigetelt szervezet kezeli.
+Az elektronikus rendszerben kezelt személyes adatok kizárólag a bejelentések vizsgálatához és bejelentővel való kapcsolattartáshoz szükségesek.
+A bejelentések kivizsgálása pártatlanul, a jogszabályi rendelkezések és belső szabályzatok betartásával történik.
+3. Adatkezelés
+
+Személyes adatokat csak az azonosítás és kapcsolattartás céljából kezelünk.
+A bejelentő személyazonosságát bizalmasan kezeljük, és csak a vizsgálatot végző személyek ismerhetik meg.
+Személyes adatait harmadik fél részére kizárólag jogszabályi kötelezettség estén továbbítjuk.
+4. Visszaélés-bejelentés Vizsgálatának Folyamata
+
+A bejelentést legfeljebb 30 napon belül kivizsgáljuk, kivéve, ha különösen indokolt esetben ezt a határidőt meghosszabbítjuk.
+A bejelentést kivizsgáló visszaigazolást küld a bejelentés kézhezvételét követően 7 napon belül.
+A bejelentés névtelenül is megtehető, azonban anonim bejelentés esetén a bejelentőnek figyelembe kell vennie, hogy kapcsolattartási adat megadása hiányában, ha a bejelentésben megadott információ nem elegendő vagy nem megfelelő a bejelentés kivizsgálásához, illetve a vizsgálat megindításához vagy eredményes lefolytatásához, úgy további információ nem beszerezhető, úgy a vizsgálat eredmény nélkül kerülhet lezárásra, valamint a névtelen bejelentő részére az eljárással kapcsolatban a társaság semmilyen tájékoztatást nem küld. Felhívjuk továbbá figyelmüket arra is, hogy a Panasztörvény alapján az anonim bejelentés kivizsgálása mellőzhető.
+5. Kivizsgálás Eredménye
+
+A kivizsgálás eredményéről részletes tájékoztatást adunk, beleértve a megoldásra vagy rendezésre irányuló intézkedéseket.
+Ha a bejelentés alapján büntetőeljárás indokolt, megteszünk minden szükséges lépést.
+6. Kivizsgálás Elutasítása
+
+Bizonyos esetekben a bejelentés kivizsgálását elutasíthatjuk, például ismételt, azonos tartalmú vagy azonosíthatatlan személy által tett bejelentés esetén.
+Ebben az esetben írásban tájékoztatjuk Önt a döntésről és annak okairól.
+Köszönjük, hogy elkötelezett a munkahelyi integritás és tisztesség mellett. Biztosítjuk Önt, hogy minden bejelentést komolyan veszünk, és azok kezelését a legnagyobb gondossággal és diszkrécióval végezzük.
+
+Budapest, 2023. december 17.
+
+Üdvözlettel,
+Maximont Kft.
+
+Bejelentés
+Visszaélés-bejelentés / Bejelentés
+Tájékoztatjuk, hogy ezen a felületen kizárólag a panaszokról és közérdekű bejelentésekről, valamint a visszaélések bejelentésével összefüggő szabályokról szóló 2023. évi XXV. törvény alapján tehető bejelentés.
+
+A belső visszaélés-bejelentési rendszerbe jogellenes vagy jogellenesnek feltételezett cselekményeket, mulasztásokat vagy egyéb visszaéléseket lehet bejelenteni.
+
+Bejelentést tehetnek:
+
+A foglalkoztató alkalmazottai, volt alkalmazottai, illetve azok, akik szeretnének foglalkoztatási jogviszonyt létesíteni a foglalkoztatóval.
+
+Az egyéni vállalkozók, tulajdonosok, vezető tisztségviselők, szerződéses kapcsolatban álló személyek, gyakornokok, önkéntesek, valamint az a személy, akinek jogviszonya vagy szerződéses kapcsolata a társasággal megszűnt.
+
+Kérjük, hogy mielőtt sor kerülne a bejelentés megtételére, olvassa el a jelen oldalon található tájékoztatókat.
+
+Tájékoztató a Bejelentőknek a Visszaélés-bejelentésekkel Kapcsolatos Eljárásról
+Panaszkezelésre vonatkozó adatkezelési tájékoztató
+
+Bejelentés
+Vezetéknév (nem kötelező)
+Keresztnév (nem kötelező)
+E-mail (nem kötelező)
+Telefonszám (nem kötelező)
+Bejelentés (kötelező)
+
+Elküld
+
+
+
+Cookie elfogadó
+X
+Funkció cookie
+Statisztikai cookie
+FUNKCIÓ COOKIE
+A weboldal működéséhez elengedhetetlen cookiek:
+
+
+PHPSESSID (munkamenet azonosító)
+cookies_accepted (cookie beállítások mentése)
+Csak a szükségeseket fogadom el
+Összes engedélyezése
+Beállítások mentése
+
+
+STATISZTIKA COOKIE
+A weboldalunkon a felhasználói élmény javítása érdekében méréseket végzünk és anonim adatokat gyűtjünk. Erre a feladatra a piacon bevált, általánosan elfogadott külső szolgáltatásokat használunk. Ezek a szolgáltatások cookie-kat rakhatnak le, erre ráhatásunk nincsen. További információ az adott szolgáltatások tájékoztató oldalán található:
+
+Google Analytics

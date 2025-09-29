@@ -1,0 +1,552 @@
+<!-- Cookie Banner -->
+<div id="cookieBanner" class="cookie-banner" style="display: none;">
+    <div class="cookie-banner-content">
+        <div class="cookie-banner-text">
+            <h3><i class="fas fa-cookie-bite"></i> Cookie-k használata</h3>
+            <p>Weboldalunk sütiket (cookie-kat) használ a felhasználói élmény javítása érdekében. A funkcionális sütik elengedhetetlenek a weboldal működéséhez, míg a statisztikai és marketing sütik használata opcionális.</p>
+        </div>
+        <div class="cookie-banner-actions">
+            <button id="acceptAllCookies" class="btn btn-primary">
+                <i class="fas fa-check"></i>
+                Összes elfogadása
+            </button>
+            <button id="acceptNecessary" class="btn btn-outline">
+                <i class="fas fa-cog"></i>
+                Csak szükségesek
+            </button>
+            <button id="customizeCookies" class="btn btn-link">
+                <i class="fas fa-cogs"></i>
+                Testreszabás
+            </button>
+        </div>
+    </div>
+</div>
+
+<!-- Cookie Preferences Modal -->
+<div id="cookieModal" class="cookie-modal" style="display: none;">
+    <div class="cookie-modal-overlay"></div>
+    <div class="cookie-modal-content">
+        <div class="cookie-modal-header">
+            <h3>Cookie Beállítások</h3>
+            <button id="closeCookieModal" class="modal-close">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        
+        <div class="cookie-modal-body">
+            <div class="cookie-category">
+                <div class="cookie-category-header">
+                    <div class="category-info">
+                        <h4><i class="fas fa-cog"></i> Funkcionális Cookie-k</h4>
+                        <p>Ezek a cookie-k elengedhetetlenek a weboldal működéséhez.</p>
+                    </div>
+                    <label class="cookie-toggle">
+                        <input type="checkbox" id="functionalCookies" checked disabled>
+                        <span class="toggle-slider"></span>
+                    </label>
+                </div>
+            </div>
+            
+            <div class="cookie-category">
+                <div class="cookie-category-header">
+                    <div class="category-info">
+                        <h4><i class="fas fa-chart-bar"></i> Statisztikai Cookie-k</h4>
+                        <p>Segítenek megérteni, hogyan használják a látogatók a weboldalt.</p>
+                    </div>
+                    <label class="cookie-toggle">
+                        <input type="checkbox" id="analyticsCookies">
+                        <span class="toggle-slider"></span>
+                    </label>
+                </div>
+            </div>
+            
+            <div class="cookie-category">
+                <div class="cookie-category-header">
+                    <div class="category-info">
+                        <h4><i class="fas fa-bullhorn"></i> Marketing Cookie-k</h4>
+                        <p>Személyre szabott hirdetések megjelenítésére szolgálnak.</p>
+                    </div>
+                    <label class="cookie-toggle">
+                        <input type="checkbox" id="marketingCookies">
+                        <span class="toggle-slider"></span>
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <div class="cookie-modal-footer">
+            <button id="saveCookiePreferences" class="btn btn-primary">
+                <i class="fas fa-save"></i>
+                Beállítások mentése
+            </button>
+            <a href="/cookie-kezeles" class="btn btn-link">
+                További információ
+            </a>
+        </div>
+    </div>
+</div>
+
+<style>
+.cookie-banner {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(135deg, #2c3e50, #34495e);
+    color: white;
+    z-index: 10000;
+    box-shadow: 0 -4px 20px rgba(0,0,0,0.3);
+    animation: slideUp 0.5s ease-out;
+}
+
+@keyframes slideUp {
+    from { transform: translateY(100%); }
+    to { transform: translateY(0); }
+}
+
+.cookie-banner-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.cookie-banner-text {
+    flex: 1;
+}
+
+.cookie-banner-text h3 {
+    color: white;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.2rem;
+}
+
+.cookie-banner-text p {
+    margin: 0;
+    color: rgba(255,255,255,0.9);
+    line-height: 1.5;
+    font-size: 0.95rem;
+}
+
+.cookie-banner-actions {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.cookie-banner .btn {
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+.cookie-banner .btn-primary {
+    background-color: #3498db;
+    border-color: #3498db;
+}
+
+.cookie-banner .btn-primary:hover {
+    background-color: #2980b9;
+    transform: translateY(-2px);
+}
+
+.cookie-banner .btn-outline {
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+}
+
+.cookie-banner .btn-outline:hover {
+    background-color: white;
+    color: #2c3e50;
+}
+
+.cookie-banner .btn-link {
+    background: none;
+    border: none;
+    color: rgba(255,255,255,0.8);
+    text-decoration: underline;
+    padding: 10px 15px;
+}
+
+.cookie-banner .btn-link:hover {
+    color: white;
+}
+
+.cookie-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 10001;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: fadeIn 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.cookie-modal-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0,0,0,0.7);
+}
+
+.cookie-modal-content {
+    position: relative;
+    background-color: var(--card-bg, #ffffff);
+    border-radius: 15px;
+    max-width: 500px;
+    width: 90%;
+    max-height: 80vh;
+    overflow-y: auto;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+    animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+    from { transform: scale(0.9) translateY(-20px); opacity: 0; }
+    to { transform: scale(1) translateY(0); opacity: 1; }
+}
+
+.cookie-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 25px;
+    border-bottom: 1px solid var(--border-color, #e9ecef);
+}
+
+.cookie-modal-header h3 {
+    color: var(--primary-color);
+    margin: 0;
+}
+
+.modal-close {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    color: var(--text-secondary, #666);
+    cursor: pointer;
+    padding: 5px;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+}
+
+.modal-close:hover {
+    background-color: var(--bg-secondary, #f8f9fa);
+    color: var(--primary-color);
+}
+
+.cookie-modal-body {
+    padding: 25px;
+}
+
+.cookie-category {
+    margin-bottom: 20px;
+    padding: 20px;
+    background-color: var(--bg-secondary, #f8f9fa);
+    border-radius: 10px;
+    border: 1px solid var(--border-color, #e9ecef);
+}
+
+.cookie-category-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.category-info h4 {
+    color: var(--primary-color);
+    margin-bottom: 5px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 1.1rem;
+}
+
+.category-info p {
+    margin: 0;
+    color: var(--text-secondary, #666);
+    font-size: 0.9rem;
+    line-height: 1.4;
+}
+
+.cookie-toggle {
+    position: relative;
+    display: inline-block;
+    width: 50px;
+    height: 24px;
+    flex-shrink: 0;
+}
+
+.cookie-toggle input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.toggle-slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    transition: 0.3s;
+    border-radius: 24px;
+}
+
+.toggle-slider:before {
+    position: absolute;
+    content: "";
+    height: 18px;
+    width: 18px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    transition: 0.3s;
+    border-radius: 50%;
+}
+
+input:checked + .toggle-slider {
+    background-color: var(--primary-color);
+}
+
+input:checked + .toggle-slider:before {
+    transform: translateX(26px);
+}
+
+input:disabled + .toggle-slider {
+    background-color: var(--primary-color);
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.cookie-modal-footer {
+    padding: 20px 25px;
+    border-top: 1px solid var(--border-color, #e9ecef);
+    display: flex;
+    gap: 15px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+@media (max-width: 768px) {
+    .cookie-banner-content {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+    
+    .cookie-banner-actions {
+        justify-content: center;
+    }
+    
+    .cookie-banner .btn {
+        flex: 1;
+        min-width: 120px;
+    }
+    
+    .cookie-modal-content {
+        width: 95%;
+        margin: 10px;
+    }
+    
+    .cookie-modal-footer {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .cookie-modal-footer .btn {
+        width: 100%;
+    }
+    
+    .cookie-category-header {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+}
+</style>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const cookieBanner = document.getElementById('cookieBanner');
+    const cookieModal = document.getElementById('cookieModal');
+    const acceptAllBtn = document.getElementById('acceptAllCookies');
+    const acceptNecessaryBtn = document.getElementById('acceptNecessary');
+    const customizeBtn = document.getElementById('customizeCookies');
+    const closeModalBtn = document.getElementById('closeCookieModal');
+    const savePreferencesBtn = document.getElementById('saveCookiePreferences');
+    
+    // Ellenőrizzük, hogy már elfogadta-e a cookie-kat
+    if (!localStorage.getItem('cookiesAccepted')) {
+        setTimeout(() => {
+            cookieBanner.style.display = 'block';
+        }, 1000);
+    } else {
+        // Betöltjük a mentett beállításokat
+        loadCookiePreferences();
+    }
+    
+    // Összes cookie elfogadása
+    acceptAllBtn.addEventListener('click', function() {
+        const preferences = {
+            functional: true,
+            analytics: true,
+            marketing: true
+        };
+        saveCookieSettings(preferences);
+        hideBanner();
+    });
+    
+    // Csak szükséges cookie-k
+    acceptNecessaryBtn.addEventListener('click', function() {
+        const preferences = {
+            functional: true,
+            analytics: false,
+            marketing: false
+        };
+        saveCookieSettings(preferences);
+        hideBanner();
+    });
+    
+    // Testreszabás modal megnyitása
+    customizeBtn.addEventListener('click', function() {
+        loadModalPreferences();
+        cookieModal.style.display = 'flex';
+    });
+    
+    // Modal bezárása
+    closeModalBtn.addEventListener('click', function() {
+        cookieModal.style.display = 'none';
+    });
+    
+    // Modal bezárása overlay kattintásra
+    document.querySelector('.cookie-modal-overlay').addEventListener('click', function() {
+        cookieModal.style.display = 'none';
+    });
+    
+    // Beállítások mentése
+    savePreferencesBtn.addEventListener('click', function() {
+        const preferences = {
+            functional: true, // Mindig engedélyezve
+            analytics: document.getElementById('analyticsCookies').checked,
+            marketing: document.getElementById('marketingCookies').checked
+        };
+        saveCookieSettings(preferences);
+        cookieModal.style.display = 'none';
+        hideBanner();
+    });
+    
+    function saveCookieSettings(preferences) {
+        localStorage.setItem('cookiePreferences', JSON.stringify(preferences));
+        localStorage.setItem('cookiesAccepted', 'true');
+        
+        // Google Analytics kezelése
+        if (preferences.analytics) {
+            enableGoogleAnalytics();
+        } else {
+            disableGoogleAnalytics();
+        }
+        
+        // Marketing cookie-k kezelése
+        if (preferences.marketing) {
+            enableMarketingCookies();
+        } else {
+            disableMarketingCookies();
+        }
+        
+        console.log('Cookie beállítások mentve:', preferences);
+    }
+    
+    function loadCookiePreferences() {
+        const preferences = JSON.parse(localStorage.getItem('cookiePreferences') || '{}');
+        
+        if (preferences.analytics) {
+            enableGoogleAnalytics();
+        }
+        if (preferences.marketing) {
+            enableMarketingCookies();
+        }
+    }
+    
+    function loadModalPreferences() {
+        const preferences = JSON.parse(localStorage.getItem('cookiePreferences') || '{}');
+        
+        if (preferences.analytics !== undefined) {
+            document.getElementById('analyticsCookies').checked = preferences.analytics;
+        }
+        if (preferences.marketing !== undefined) {
+            document.getElementById('marketingCookies').checked = preferences.marketing;
+        }
+    }
+    
+    function hideBanner() {
+        cookieBanner.style.animation = 'slideDown 0.5s ease-out forwards';
+        setTimeout(() => {
+            cookieBanner.style.display = 'none';
+        }, 500);
+    }
+    
+    function enableGoogleAnalytics() {
+        if (typeof gtag !== 'undefined') {
+            gtag('consent', 'update', {
+                'analytics_storage': 'granted'
+            });
+        }
+    }
+    
+    function disableGoogleAnalytics() {
+        if (typeof gtag !== 'undefined') {
+            gtag('consent', 'update', {
+                'analytics_storage': 'denied'
+            });
+        }
+    }
+    
+    function enableMarketingCookies() {
+        if (typeof gtag !== 'undefined') {
+            gtag('consent', 'update', {
+                'ad_storage': 'granted'
+            });
+        }
+    }
+    
+    function disableMarketingCookies() {
+        if (typeof gtag !== 'undefined') {
+            gtag('consent', 'update', {
+                'ad_storage': 'denied'
+            });
+        }
+    }
+});
+
+// CSS animáció hozzáadása
+const style = document.createElement('style');
+style.textContent = `
+    @keyframes slideDown {
+        from { transform: translateY(0); }
+        to { transform: translateY(100%); }
+    }
+`;
+document.head.appendChild(style);
+</script>

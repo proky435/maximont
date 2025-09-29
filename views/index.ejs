@@ -1,0 +1,113 @@
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-background">
+        <video autoplay muted loop class="hero-video">
+            <source src="/videos/hero-video.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+    </div>
+    
+    <div class="container">
+        <div class="hero-content">
+            <h1 class="hero-title"><%= content.hero.title %></h1>
+            <p class="hero-subtitle"><%= content.hero.subtitle %></p>
+            <a href="/kapcsolat" class="btn btn-primary btn-large">
+                <%= content.hero.cta %>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Services Section -->
+<section class="services section">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title"><%= content.services.title %></h2>
+        </div>
+        
+        <div class="services-grid">
+            <% content.services.items.forEach(service => { %>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-<%= service.slug === 'acelszerkezet' ? 'industry' : service.slug === 'csoszereles' ? 'pipe' : 'fire' %>"></i>
+                    </div>
+                    <h3 class="service-title"><%= service.title %></h3>
+                    <p class="service-description"><%= service.description %></p>
+                    <a href="/szolgaltatasok/<%= service.slug %>" class="btn btn-outline">
+                        <%= service.button %>
+                    </a>
+                </div>
+            <% }); %>
+        </div>
+    </div>
+</section>
+
+<!-- Advantages Section -->
+<section class="advantages section section-gray">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title"><%= content.advantages.title %></h2>
+        </div>
+        
+        <div class="advantages-grid">
+            <% content.advantages.items.forEach(advantage => { %>
+                <div class="advantage-item">
+                    <div class="advantage-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <div class="advantage-content">
+                        <h3 class="advantage-title"><%= advantage.title %></h3>
+                        <p class="advantage-description"><%= advantage.description %></p>
+                    </div>
+                </div>
+            <% }); %>
+        </div>
+    </div>
+</section>
+
+<!-- Featured Projects Section -->
+<section class="featured-projects section">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title"><%= content.references.title %></h2>
+        </div>
+        
+        <div class="projects-grid">
+            <% featuredProjects.forEach(project => { %>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="<%= project.kepUrl %>" alt="<%= project.nev %>" loading="lazy">
+                        <div class="project-overlay">
+                            <a href="/projektek/<%= project.id %>" class="btn btn-primary">Részletek</a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category"><%= project.kategoria %></span>
+                        <h3 class="project-title"><%= project.nev %></h3>
+                        <p class="project-description">
+                            <%= project.leiras.substring(0, 120) %>...
+                        </p>
+                    </div>
+                </div>
+            <% }); %>
+        </div>
+        
+        <div class="section-cta">
+            <a href="/projektek" class="btn btn-outline btn-large">
+                <%= content.references.cta %>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="cta-section">
+    <div class="container">
+        <div class="cta-content">
+            <h2>Készen áll a következő projektre?</h2>
+            <p>Vegye fel velünk a kapcsolatot, és beszéljük meg, hogyan segíthetünk Önnek!</p>
+            <a href="/kapcsolat" class="btn btn-primary btn-large">Kapcsolatfelvétel</a>
+        </div>
+    </div>
+</section>

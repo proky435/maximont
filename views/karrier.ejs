@@ -1,0 +1,79 @@
+<!-- Career Page -->
+<section class="page-header">
+    <div class="container">
+        <div class="breadcrumb">
+            <a href="/">Főoldal</a>
+            <span>/</span>
+            <span>Karrier</span>
+        </div>
+        <h1 class="page-title"><%= content.title %></h1>
+        <p class="page-subtitle"><%= content.description %></p>
+    </div>
+</section>
+
+<section class="job-listings section">
+    <div class="container">
+        <h2 class="section-title">Aktuális nyitott pozíciók</h2>
+        
+        <div class="jobs-grid">
+            <% jobs.forEach(job => { %>
+                <div class="job-card">
+                    <div class="job-header">
+                        <h3 class="job-title"><%= job.title %></h3>
+                        <div class="job-meta">
+                            <span class="job-location">
+                                <i class="fas fa-map-marker-alt"></i> <%= job.location %>
+                            </span>
+                            <span class="job-type">
+                                <i class="fas fa-clock"></i> <%= job.type %>
+                            </span>
+                        </div>
+                    </div>
+                    
+                    <div class="job-content">
+                        <p class="job-description"><%= job.description %></p>
+                        
+                        <div class="job-requirements">
+                            <h4>Elvárások:</h4>
+                            <ul>
+                                <% job.requirements.forEach(requirement => { %>
+                                    <li><%= requirement %></li>
+                                <% }); %>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="job-footer">
+                        <a href="mailto:allas@maximont.hu?subject=Jelentkezés: <%= job.title %>" class="btn btn-primary">
+                            Jelentkezem
+                        </a>
+                    </div>
+                </div>
+            <% }); %>
+        </div>
+        
+        <% if (jobs.length === 0) { %>
+            <div class="no-jobs">
+                <h3>Jelenleg nincsenek nyitott pozíciók</h3>
+                <p>Kérjük, látogasson vissza később, vagy küldje el önéletrajzát spontán jelentkezésként.</p>
+            </div>
+        <% } %>
+    </div>
+</section>
+
+<section class="spontaneous-application section section-gray">
+    <div class="container">
+        <div class="application-content">
+            <h2>Nincs Önnek megfelelő pozíció?</h2>
+            <p>
+                Küldje el nekünk önéletrajzát az 
+                <a href="mailto:allas@maximont.hu">allas@maximont.hu</a> 
+                e-mail címre, és felvesszük Önnel a kapcsolatot, 
+                amint releváns lehetőséget találunk.
+            </p>
+            <a href="mailto:allas@maximont.hu?subject=Spontán jelentkezés" class="btn btn-primary">
+                Spontán jelentkezés
+            </a>
+        </div>
+    </div>
+</section>

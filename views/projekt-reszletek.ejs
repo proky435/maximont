@@ -1,0 +1,57 @@
+<!-- Project Detail Page -->
+<section class="page-header">
+    <div class="container">
+        <div class="breadcrumb">
+            <a href="/">Főoldal</a>
+            <span>/</span>
+            <a href="/projektek">Projektek</a>
+            <span>/</span>
+            <span><%= project.nev %></span>
+        </div>
+        <h1 class="page-title"><%= project.nev %></h1>
+        <div class="project-meta">
+            <span class="project-category"><%= project.kategoria %></span>
+            <span class="project-year"><%= project.ev %></span>
+            <span class="project-location"><i class="fas fa-map-marker-alt"></i> <%= project.helyszin %></span>
+        </div>
+    </div>
+</section>
+
+<section class="project-detail section">
+    <div class="container">
+        <div class="project-detail-content">
+            <div class="project-image-large">
+                <img src="<%= project.kepUrl %>" alt="<%= project.nev %>" class="project-main-image">
+            </div>
+            
+            <div class="project-description">
+                <h2>Projekt részletei</h2>
+                <p class="lead"><%= project.leiras %></p>
+                
+                <div class="project-specs">
+                    <div class="spec-item">
+                        <h4>Kategória</h4>
+                        <p><%= project.kategoria %></p>
+                    </div>
+                    <div class="spec-item">
+                        <h4>Év</h4>
+                        <p><%= project.ev %></p>
+                    </div>
+                    <div class="spec-item">
+                        <h4>Helyszín</h4>
+                        <p><%= project.helyszin %></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="project-navigation">
+            <a href="/projektek" class="btn btn-outline">
+                <i class="fas fa-arrow-left"></i> Vissza a projektekhez
+            </a>
+            <a href="/kapcsolat" class="btn btn-primary">
+                Hasonló projektet szeretnék
+            </a>
+        </div>
+    </div>
+</section>

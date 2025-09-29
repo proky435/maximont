@@ -1,0 +1,85 @@
+<!-- Service Detail Page -->
+<section class="page-header">
+    <div class="container">
+        <div class="breadcrumb">
+            <a href="/">Főoldal</a>
+            <span>/</span>
+            <a href="/szolgaltatasok">Szolgáltatások</a>
+            <span>/</span>
+            <span><%= service.title %></span>
+        </div>
+        <h1 class="page-title"><%= service.title %></h1>
+        <p class="page-subtitle"><%= service.subtitle %></p>
+    </div>
+</section>
+
+<section class="service-detail section">
+    <div class="container">
+        <div class="service-content">
+            <div class="service-description">
+                <p class="lead"><%= service.description %></p>
+            </div>
+            
+            <% if (service.services) { %>
+                <div class="service-list">
+                    <h3>Szolgáltatásaink ebben a kategóriában:</h3>
+                    <ul class="feature-list">
+                        <% service.services.forEach(item => { %>
+                            <li><i class="fas fa-check"></i> <%= item %></li>
+                        <% }); %>
+                    </ul>
+                </div>
+            <% } %>
+            
+            <% if (service.technology) { %>
+                <div class="technology-section">
+                    <h3>Technológiai háttér:</h3>
+                    <ul class="feature-list">
+                        <% service.technology.forEach(tech => { %>
+                            <li><i class="fas fa-cog"></i> <%= tech %></li>
+                        <% }); %>
+                    </ul>
+                </div>
+            <% } %>
+            
+            <% if (service.advantages) { %>
+                <div class="advantages-section">
+                    <h3>Miért válasszon minket?</h3>
+                    <ul class="feature-list">
+                        <% service.advantages.forEach(advantage => { %>
+                            <li><i class="fas fa-star"></i> <%= advantage %></li>
+                        <% }); %>
+                    </ul>
+                </div>
+            <% } %>
+            
+            <% if (service.methods) { %>
+                <div class="methods-section">
+                    <h3>Hegesztési eljárásaink:</h3>
+                    <ul class="feature-list">
+                        <% service.methods.forEach(method => { %>
+                            <li><i class="fas fa-fire"></i> <%= method %></li>
+                        <% }); %>
+                    </ul>
+                </div>
+            <% } %>
+            
+            <% if (service.certifications) { %>
+                <div class="certifications-section">
+                    <h3>Minősítéseink:</h3>
+                    <ul class="feature-list">
+                        <% service.certifications.forEach(cert => { %>
+                            <li><i class="fas fa-certificate"></i> <%= cert %></li>
+                        <% }); %>
+                    </ul>
+                </div>
+            <% } %>
+            
+            <div class="service-cta">
+                <a href="/kapcsolat" class="btn btn-primary btn-large">
+                    <%= service.cta %>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>

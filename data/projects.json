@@ -1,0 +1,62 @@
+[
+  {
+    "id": "projekt-1",
+    "nev": "Erőművi kazán felújítás, Németország",
+    "kategoria": "Technológiai csőszerelés",
+    "leiras": "A projekt keretében 5000 méter nagynyomású csővezeték hegesztését és telepítését végeztük el, a szigorú határidők betartásával. A munka magában foglalta a meglévő rendszer részleges bontását, új csőszakaszok előszerelését és helyszíni hegesztését.",
+    "kepUrl": "/images/projektek/projekt-1.svg",
+    "ev": "2023",
+    "helyszin": "Németország",
+    "kiemelt": true
+  },
+  {
+    "id": "projekt-2",
+    "nev": "Ipari csarnok tartószerkezete, Ausztria",
+    "kategoria": "Acélszerkezet",
+    "leiras": "Egy 3000 négyzetméteres logisztikai központ teljes acélszerkezetének gyártása és helyszíni szerelése. A projekt különlegessége a 25 méteres fesztávolságú tartók precíz gyártása és telepítése volt.",
+    "kepUrl": "/images/00f5eb8e.jpg",
+    "ev": "2023",
+    "helyszin": "Ausztria",
+    "kiemelt": true
+  },
+  {
+    "id": "projekt-3",
+    "nev": "Vegyipari üzem csőrendszere, Hollandia",
+    "kategoria": "Technológiai csőszerelés",
+    "leiras": "Komplex vegyipari technológia kiépítése, különleges saválló anyagokból. A projekt során 2000 méter rozsdamentes csővezeték került telepítésre, szigorú minőségi előírások mellett.",
+    "kepUrl": "/images/0233010e.jpg",
+    "ev": "2022",
+    "helyszin": "Hollandia",
+    "kiemelt": false
+  },
+  {
+    "id": "projekt-4",
+    "nev": "Élelmiszeripari üzem, Magyarország",
+    "kategoria": "Acélszerkezet",
+    "leiras": "Tejfeldolgozó üzem teljes acélszerkezetének gyártása és szerelése, valamint a technológiai csőrendszerek kiépítése. Higiéniai előírásoknak megfelelő kivitelezés.",
+    "kepUrl": "/images/242ba51b.jpg",
+    "ev": "2022",
+    "helyszin": "Magyarország",
+    "kiemelt": true
+  },
+  {
+    "id": "projekt-5",
+    "nev": "Hídszerkezet felújítás, Csehország",
+    "kategoria": "Hegesztés",
+    "leiras": "Ipari terület közúti hídszerkezetének teljes felújítása, beleértve a rozsdás részek cseréjét és a teljes szerkezet megerősítését. Speciális hegesztési eljárások alkalmazása.",
+    "kepUrl": "/images/42c59991.jpg",
+    "ev": "2021",
+    "helyszin": "Csehország",
+    "kiemelt": false
+  },
+  {
+    "id": "projekt-6",
+    "nev": "Olajfinomító karbantartás, Szlovákia",
+    "kategoria": "Technológiai csőszerelés",
+    "leiras": "Nagyüzemi olajfinomító éves karbantartása során több mint 1000 hegesztési pont javítása és 500 méter csővezeték cseréje. Extrém időjárási körülmények között végzett munka.",
+    "kepUrl": "/images/44ebfe0e.jpg",
+    "ev": "2021",
+    "helyszin": "Szlovákia",
+    "kiemelt": false
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "hegeszto-awi",
+    "title": "Minősített AWI hegesztő",
+    "location": "Változó (nemzetközi projektek)",
+    "type": "Teljes munkaidő",
+    "description": "Argon védőgázas hegesztési munkák végzése nemzetközi projekteken. Elvárások: AWI minősítés, min. 3 év tapasztalat, nyelvtudás előny.",
+    "requirements": [
+      "Érvényes AWI hegesztői minősítés",
+      "Minimum 3 év szakmai tapasztalat",
+      "Fizikai alkalmasság",
+      "Csapatmunkára való készség",
+      "Német vagy angol nyelvtudás előny"
+    ]
+  },
+  {
+    "id": "csoszerelo",
+    "title": "Izometriás csőszerelő",
+    "location": "Változó (nemzetközi projektek)",
+    "type": "Teljes munkaidő", 
+    "description": "Ipari csőrendszerek szerelése izometrikus tervek alapján. Elvárások: csőszerelői végzettség, tervolvasási készség, rugalmasság.",
+    "requirements": [
+      "Csőszerelői szakképesítés",
+      "Izometrikus tervek olvasási készsége",
+      "Minimum 2 év ipari tapasztalat",
+      "Hegesztési ismeretek előny",
+      "Mobilitás, utazási készség"
+    ]
+  },
+  {
+    "id": "lakatos",
+    "title": "Ipari lakatos",
+    "location": "Debrecen / Nemzetközi projektek",
+    "type": "Teljes munkaidő",
+    "description": "Acélszerkezetek gyártása és szerelése műhelyben és helyszínen. Elvárások: lakatos végzettség, precíz munkavégzés, CNC gépkezelési tapasztalat előny.",
+    "requirements": [
+      "Lakatos szakképesítés",
+      "Műszaki rajz olvasási készség",
+      "Precíz munkavégzés",
+      "CNC gépkezelési tapasztalat előny",
+      "Csapatmunkára való készség"
+    ]
+  }
+]

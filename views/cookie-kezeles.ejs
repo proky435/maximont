@@ -1,0 +1,553 @@
+<!-- Cookie kezelési oldal -->
+<div class="page-header">
+    <div class="container">
+        <div class="page-header-content">
+            <h1>Cookie Kezelés</h1>
+            <p class="page-subtitle">Süti beállítások és tájékoztatás</p>
+        </div>
+    </div>
+</div>
+
+<div class="page-content">
+    <div class="container">
+        <div class="cookie-content">
+            
+            <!-- Cookie beállítások -->
+            <div class="cookie-settings">
+                <h2>Cookie Beállítások</h2>
+                <p>Itt módosíthatja a cookie beállításait. A funkcionális cookie-k elengedhetetlenek a weboldal működéséhez.</p>
+                
+                <div class="cookie-categories">
+                    <div class="cookie-category">
+                        <div class="category-header">
+                            <div class="category-info">
+                                <h3><i class="fas fa-cog"></i> Funkcionális Cookie-k</h3>
+                                <p>Ezek a cookie-k elengedhetetlenek a weboldal alapvető funkcióinak működéséhez.</p>
+                            </div>
+                            <div class="category-toggle">
+                                <label class="toggle-switch">
+                                    <input type="checkbox" id="functional-cookies" checked disabled>
+                                    <span class="toggle-slider"></span>
+                                </label>
+                                <span class="toggle-label">Mindig engedélyezve</span>
+                            </div>
+                        </div>
+                        <div class="category-details">
+                            <h4>Használt cookie-k:</h4>
+                            <ul>
+                                <li><strong>PHPSESSID</strong> - Munkamenet azonosító</li>
+                                <li><strong>cookies_accepted</strong> - Cookie beállítások mentése</li>
+                                <li><strong>theme</strong> - Téma beállítások (világos/sötét)</li>
+                                <li><strong>csrf_token</strong> - Biztonsági token</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="cookie-category">
+                        <div class="category-header">
+                            <div class="category-info">
+                                <h3><i class="fas fa-chart-bar"></i> Statisztikai Cookie-k</h3>
+                                <p>Ezek a cookie-k segítenek megérteni, hogyan használják a látogatók a weboldalt.</p>
+                            </div>
+                            <div class="category-toggle">
+                                <label class="toggle-switch">
+                                    <input type="checkbox" id="analytics-cookies">
+                                    <span class="toggle-slider"></span>
+                                </label>
+                                <span class="toggle-label">Engedélyezés</span>
+                            </div>
+                        </div>
+                        <div class="category-details">
+                            <h4>Használt szolgáltatások:</h4>
+                            <ul>
+                                <li><strong>Google Analytics</strong> - Látogatottság mérése</li>
+                                <li><strong>_ga, _ga_*</strong> - Google Analytics cookie-k</li>
+                                <li><strong>_gid</strong> - Felhasználó azonosítás</li>
+                                <li><strong>_gat</strong> - Kérések korlátozása</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="cookie-category">
+                        <div class="category-header">
+                            <div class="category-info">
+                                <h3><i class="fas fa-bullhorn"></i> Marketing Cookie-k</h3>
+                                <p>Ezek a cookie-k személyre szabott hirdetések megjelenítésére szolgálnak.</p>
+                            </div>
+                            <div class="category-toggle">
+                                <label class="toggle-switch">
+                                    <input type="checkbox" id="marketing-cookies">
+                                    <span class="toggle-slider"></span>
+                                </label>
+                                <span class="toggle-label">Engedélyezés</span>
+                            </div>
+                        </div>
+                        <div class="category-details">
+                            <h4>Használt szolgáltatások:</h4>
+                            <ul>
+                                <li><strong>Facebook Pixel</strong> - Remarketing</li>
+                                <li><strong>Google Ads</strong> - Hirdetési kampányok</li>
+                                <li><strong>LinkedIn Insight</strong> - B2B marketing</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cookie-actions">
+                    <button class="btn btn-primary" id="save-preferences">
+                        <i class="fas fa-save"></i>
+                        Beállítások mentése
+                    </button>
+                    <button class="btn btn-outline" id="accept-all">
+                        <i class="fas fa-check"></i>
+                        Összes elfogadása
+                    </button>
+                    <button class="btn btn-outline" id="reject-all">
+                        <i class="fas fa-times"></i>
+                        Összes elutasítása
+                    </button>
+                </div>
+            </div>
+
+            <!-- Cookie információk -->
+            <div class="cookie-info">
+                <h2>Mi az a Cookie?</h2>
+                <p>A cookie (süti) egy kis szöveges fájl, amelyet a weboldal az Ön böngészőjében tárol. A cookie-k segítenek a weboldalnak emlékezni az Ön beállításaira és javítani a felhasználói élményt.</p>
+
+                <div class="cookie-types-info">
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h3>Munkamenet Cookie-k</h3>
+                        <p>Ezek a cookie-k csak a böngésző bezárásáig maradnak aktívak. Segítenek a weboldal navigációjában és a bejelentkezési állapot fenntartásában.</p>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-calendar-alt"></i>
+                        </div>
+                        <h3>Állandó Cookie-k</h3>
+                        <p>Ezek a cookie-k hosszabb ideig maradnak a böngészőben. Segítenek emlékezni a beállításokra és preferenciákra a következő látogatáskor.</p>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Harmadik fél Cookie-k</h3>
+                        <p>Ezeket külső szolgáltatók (pl. Google Analytics, Facebook) helyezik el. Segítenek a teljesítmény mérésében és a marketing tevékenységekben.</p>
+                    </div>
+                </div>
+
+                <h2>Cookie-k kezelése böngészőben</h2>
+                <p>A legtöbb böngésző lehetőséget biztosít a cookie-k kezelésére. Az alábbi linkeken találhat útmutatást a népszerű böngészőkhöz:</p>
+
+                <div class="browser-links">
+                    <a href="https://support.google.com/chrome/answer/95647" target="_blank" class="browser-link">
+                        <i class="fab fa-chrome"></i>
+                        Google Chrome
+                    </a>
+                    <a href="https://support.mozilla.org/hu/kb/sutik-informacio-amelyet-weboldalak-tarolnak-szam" target="_blank" class="browser-link">
+                        <i class="fab fa-firefox"></i>
+                        Mozilla Firefox
+                    </a>
+                    <a href="https://support.apple.com/hu-hu/guide/safari/sfri11471/mac" target="_blank" class="browser-link">
+                        <i class="fab fa-safari"></i>
+                        Safari
+                    </a>
+                    <a href="https://support.microsoft.com/hu-hu/microsoft-edge/cookie-k-törlése-a-microsoft-edge-ben-63947406-40ac-c3b8-57b9-2a946a29ae09" target="_blank" class="browser-link">
+                        <i class="fab fa-edge"></i>
+                        Microsoft Edge
+                    </a>
+                </div>
+
+                <div class="cookie-notice">
+                    <h3><i class="fas fa-exclamation-triangle"></i> Fontos tudnivalók</h3>
+                    <ul>
+                        <li>A cookie-k letiltása befolyásolhatja a weboldal működését</li>
+                        <li>Bizonyos funkciók nem lesznek elérhetők cookie-k nélkül</li>
+                        <li>A beállítások böngészőnként és eszközönként külön kezelendők</li>
+                        <li>A cookie beállítások bármikor módosíthatók</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+.cookie-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.cookie-settings {
+    background-color: var(--card-bg, #ffffff);
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid var(--border-color, #e9ecef);
+    margin-bottom: 40px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.cookie-categories {
+    margin: 30px 0;
+}
+
+.cookie-category {
+    border: 1px solid var(--border-color, #e9ecef);
+    border-radius: 10px;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+.category-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: var(--bg-secondary, #f8f9fa);
+    cursor: pointer;
+}
+
+.category-info h3 {
+    color: var(--primary-color);
+    margin-bottom: 5px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.category-info p {
+    margin: 0;
+    color: var(--text-secondary, #666);
+    font-size: 0.9rem;
+}
+
+.category-toggle {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.toggle-switch {
+    position: relative;
+    display: inline-block;
+    width: 50px;
+    height: 24px;
+}
+
+.toggle-switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.toggle-slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    transition: 0.3s;
+    border-radius: 24px;
+}
+
+.toggle-slider:before {
+    position: absolute;
+    content: "";
+    height: 18px;
+    width: 18px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    transition: 0.3s;
+    border-radius: 50%;
+}
+
+input:checked + .toggle-slider {
+    background-color: var(--primary-color);
+}
+
+input:checked + .toggle-slider:before {
+    transform: translateX(26px);
+}
+
+input:disabled + .toggle-slider {
+    background-color: var(--primary-color);
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.toggle-label {
+    font-size: 0.9rem;
+    color: var(--text-secondary, #666);
+}
+
+.category-details {
+    padding: 20px;
+    border-top: 1px solid var(--border-color, #e9ecef);
+    background-color: var(--card-bg, #ffffff);
+}
+
+.category-details h4 {
+    color: var(--text-color, #333);
+    margin-bottom: 10px;
+}
+
+.category-details ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.category-details li {
+    margin-bottom: 5px;
+    line-height: 1.5;
+}
+
+.cookie-actions {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.cookie-info {
+    background-color: var(--card-bg, #ffffff);
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid var(--border-color, #e9ecef);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.cookie-info h2 {
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+.cookie-types-info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.info-card {
+    background-color: var(--bg-secondary, #f8f9fa);
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    border: 1px solid var(--border-color, #e9ecef);
+}
+
+.info-icon {
+    width: 60px;
+    height: 60px;
+    background-color: var(--primary-color);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px;
+    color: white;
+    font-size: 1.5rem;
+}
+
+.info-card h3 {
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.info-card p {
+    color: var(--text-secondary, #666);
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.browser-links {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.browser-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 20px;
+    background-color: var(--bg-secondary, #f8f9fa);
+    border: 1px solid var(--border-color, #e9ecef);
+    border-radius: 8px;
+    text-decoration: none;
+    color: var(--text-color, #333);
+    transition: all 0.3s ease;
+}
+
+.browser-link:hover {
+    background-color: var(--primary-color);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(52, 152, 219, 0.3);
+}
+
+.browser-link i {
+    font-size: 1.2rem;
+}
+
+.cookie-notice {
+    background: linear-gradient(135deg, #f39c12, #e67e22);
+    color: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin: 30px 0;
+}
+
+.cookie-notice h3 {
+    color: white;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.cookie-notice ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.cookie-notice li {
+    margin-bottom: 8px;
+    line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+    .category-header {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+    
+    .cookie-actions {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .cookie-actions .btn {
+        width: 100%;
+        max-width: 250px;
+    }
+    
+    .browser-links {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Cookie beállítások betöltése
+    loadCookiePreferences();
+    
+    // Eseménykezelők
+    document.getElementById('save-preferences').addEventListener('click', saveCookiePreferences);
+    document.getElementById('accept-all').addEventListener('click', acceptAllCookies);
+    document.getElementById('reject-all').addEventListener('click', rejectAllCookies);
+    
+    // Kategória részletek toggle
+    document.querySelectorAll('.category-header').forEach(header => {
+        header.addEventListener('click', function() {
+            const details = this.nextElementSibling;
+            if (details && details.classList.contains('category-details')) {
+                details.style.display = details.style.display === 'none' ? 'block' : 'none';
+            }
+        });
+    });
+    
+    function loadCookiePreferences() {
+        const preferences = JSON.parse(localStorage.getItem('cookiePreferences') || '{}');
+        
+        if (preferences.analytics !== undefined) {
+            document.getElementById('analytics-cookies').checked = preferences.analytics;
+        }
+        if (preferences.marketing !== undefined) {
+            document.getElementById('marketing-cookies').checked = preferences.marketing;
+        }
+    }
+    
+    function saveCookiePreferences() {
+        const preferences = {
+            functional: true, // Mindig engedélyezve
+            analytics: document.getElementById('analytics-cookies').checked,
+            marketing: document.getElementById('marketing-cookies').checked
+        };
+        
+        localStorage.setItem('cookiePreferences', JSON.stringify(preferences));
+        localStorage.setItem('cookiesAccepted', 'true');
+        
+        // Google Analytics kezelése
+        if (preferences.analytics) {
+            enableGoogleAnalytics();
+        } else {
+            disableGoogleAnalytics();
+        }
+        
+        showNotification('Cookie beállítások mentve!', 'success');
+    }
+    
+    function acceptAllCookies() {
+        document.getElementById('analytics-cookies').checked = true;
+        document.getElementById('marketing-cookies').checked = true;
+        saveCookiePreferences();
+    }
+    
+    function rejectAllCookies() {
+        document.getElementById('analytics-cookies').checked = false;
+        document.getElementById('marketing-cookies').checked = false;
+        saveCookiePreferences();
+    }
+    
+    function enableGoogleAnalytics() {
+        if (typeof gtag !== 'undefined') {
+            gtag('consent', 'update', {
+                'analytics_storage': 'granted'
+            });
+        }
+    }
+    
+    function disableGoogleAnalytics() {
+        if (typeof gtag !== 'undefined') {
+            gtag('consent', 'update', {
+                'analytics_storage': 'denied'
+            });
+        }
+    }
+    
+    function showNotification(message, type) {
+        const notification = document.createElement('div');
+        notification.className = `notification ${type}`;
+        notification.textContent = message;
+        notification.style.cssText = `
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: ${type === 'success' ? '#28a745' : '#dc3545'};
+            color: white;
+            padding: 15px 20px;
+            border-radius: 5px;
+            z-index: 10000;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+        `;
+        
+        document.body.appendChild(notification);
+        
+        setTimeout(() => {
+            notification.remove();
+        }, 3000);
+    }
+});
+</script>

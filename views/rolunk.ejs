@@ -1,0 +1,66 @@
+<!-- About Page -->
+<section class="page-header">
+    <div class="container">
+        <div class="breadcrumb">
+            <a href="/">Főoldal</a>
+            <span>/</span>
+            <span>Rólunk</span>
+        </div>
+        <h1 class="page-title"><%= content.title %></h1>
+    </div>
+</section>
+
+<section class="about-content section">
+    <div class="container">
+        <div class="about-text">
+            <% content.paragraphs.forEach(paragraph => { %>
+                <p class="lead"><%= paragraph %></p>
+            <% }); %>
+        </div>
+        
+        <div class="company-image">
+            <img src="/images/company-team.jpg" alt="Maximont csapat" class="about-image">
+        </div>
+    </div>
+</section>
+
+<section class="company-stats section section-gray">
+    <div class="container">
+        <h2 class="section-title">Számok és tények</h2>
+        <div class="stats-grid">
+            <div class="stat-item">
+                <div class="stat-number"><%= content.stats.founded %></div>
+                <div class="stat-label">Alapítva</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number"><%= content.stats.employees %></div>
+                <div class="stat-label">Szakemberek</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number"><%= content.stats.projects %></div>
+                <div class="stat-label">Projektek száma</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number"><%= content.stats.countries %></div>
+                <div class="stat-label">Nemzetközi jelenlét</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="mission-section section">
+    <div class="container">
+        <div class="mission-content">
+            <h2>Missziónk</h2>
+            <p class="mission-text">
+                Küldetésünk, hogy minden projektet a legmagasabb szakmai színvonalon, 
+                a határidők és a költségkeret tiszteletben tartásával valósítsunk meg. 
+                Olyan értéket teremtünk, amelyre partnereink biztonsággal építhetnek – 
+                szó szerint és átvitt értelemben is.
+            </p>
+            <div class="mission-cta">
+                <a href="/kapcsolat" class="btn btn-primary btn-large">Legyen Ön is partnerünk!</a>
+            </div>
+        </div>
+    </div>
+</section>

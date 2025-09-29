@@ -1,0 +1,259 @@
+<!-- Visszaélés-bejelentési oldal -->
+<div class="page-header">
+    <div class="container">
+        <div class="page-header-content">
+            <h1>Visszaélés-bejelentés</h1>
+            <p class="page-subtitle">Belső visszaélés-bejelentési rendszer</p>
+        </div>
+    </div>
+</div>
+
+<div class="page-content">
+    <div class="container">
+        <div class="whistleblowing-content">
+            
+            <!-- Navigáció -->
+            <div class="wb-navigation">
+                <button class="wb-nav-btn active" data-tab="info">
+                    <i class="fas fa-info-circle"></i>
+                    Tájékoztató
+                </button>
+                <button class="wb-nav-btn" data-tab="form">
+                    <i class="fas fa-edit"></i>
+                    Bejelentés
+                </button>
+                <button class="wb-nav-btn" data-tab="privacy">
+                    <i class="fas fa-shield-alt"></i>
+                    Adatvédelem
+                </button>
+            </div>
+
+            <!-- Tájékoztató tab -->
+            <div class="wb-tab active" id="info-tab">
+                <div class="wb-intro">
+                    <div class="intro-text">
+                        <h2>Tájékoztató a Bejelentőknek</h2>
+                        <p>Tisztelt Bejelentő! Ön egy olyan folyamat részese, amely lehetővé teszi, hogy a munkahelyi visszaélésekről biztonságosan és felelősséggel számoljon be. Az alábbiakban tájékoztatjuk Önt a visszaélés-bejelentések kezelésével kapcsolatos eljárásról.</p>
+                    </div>
+                </div>
+
+                <div class="wb-sections">
+                    <div class="wb-section">
+                        <div class="section-header">
+                            <div class="section-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <h3>1. A Bejelentő Védelme</h3>
+                        </div>
+                        <div class="section-content">
+                            <ul>
+                                <li>A bejelentőket semmiféle hátrányos megkülönböztetés vagy hátrányos jogkövetkezmény nem érheti a bejelentés miatt.</li>
+                                <li>A bejelentőt akkor sem érheti hátrány, ha az általa jóhiszeműen tett bejelentés a vizsgálat során megalapozatlannak bizonyul.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="wb-section">
+                        <div class="section-header">
+                            <div class="section-icon">
+                                <i class="fas fa-cogs"></i>
+                            </div>
+                            <h3>2. A Bejelentés Kezelése</h3>
+                        </div>
+                        <div class="section-content">
+                            <ul>
+                                <li>A bejelentéseket egy független, társasági hierarchiától elszigetelt szervezet kezeli.</li>
+                                <li>A bejelentések kivizsgálása pártatlanul, a jogszabályi rendelkezések betartásával történik.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="wb-section">
+                        <div class="section-header">
+                            <div class="section-icon">
+                                <i class="fas fa-search"></i>
+                            </div>
+                            <h3>3. Vizsgálat Folyamata</h3>
+                        </div>
+                        <div class="section-content">
+                            <ul>
+                                <li>A bejelentést legfeljebb <strong>30 napon belül</strong> kivizsgáljuk.</li>
+                                <li>Visszaigazolást küldünk <strong>7 napon belül</strong>.</li>
+                                <li>A bejelentés <strong>névtelenül</strong> is megtehető.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="wb-footer">
+                    <p><strong>Köszönjük, hogy elkötelezett a munkahelyi integritás mellett.</strong></p>
+                    <div class="signature">
+                        <p>Budapest, 2023. december 17.</p>
+                        <p><strong>Maximont Kft.</strong></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bejelentési űrlap tab -->
+            <div class="wb-tab" id="form-tab">
+                <div class="form-intro">
+                    <h2>Visszaélés-bejelentés</h2>
+                    <p>A 2023. évi XXV. törvény alapján tehető bejelentés.</p>
+                    
+                    <div class="alert alert-info">
+                        <i class="fas fa-info-circle"></i>
+                        <div>Jogellenes cselekményeket, mulasztásokat vagy visszaéléseket lehet bejelenteni.</div>
+                    </div>
+                </div>
+
+                <form class="whistleblowing-form" method="POST" action="/visszaeles-bejelentes">
+                    <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+                    
+                    <div class="form-section">
+                        <h3>Személyes adatok (nem kötelező)</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="vezetekNev">Vezetéknév</label>
+                                <input type="text" id="vezetekNev" name="vezetekNev" class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label for="keresztNev">Keresztnév</label>
+                                <input type="text" id="keresztNev" name="keresztNev" class="form-control">
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">E-mail cím</label>
+                                <input type="email" id="email" name="email" class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label for="telefon">Telefonszám</label>
+                                <input type="tel" id="telefon" name="telefon" class="form-control">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h3>Bejelentés tartalma *</h3>
+                        <div class="form-group">
+                            <label for="bejelentes">Részletes leírás</label>
+                            <textarea id="bejelentes" name="bejelentes" rows="8" class="form-control" required></textarea>
+                        </div>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i>
+                            Bejelentés elküldése
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Adatvédelmi tab -->
+            <div class="wb-tab" id="privacy-tab">
+                <div class="privacy-content">
+                    <h2>Adatkezelési tájékoztató</h2>
+                    
+                    <div class="privacy-section">
+                        <h3>Adatkezelő</h3>
+                        <div class="info-box">
+                            <div class="info-row"><strong>Név:</strong> Maximont Kft.</div>
+                            <div class="info-row"><strong>Cím:</strong> H-1116 Budapest, Hunyadi János út 162. B. ép. 5. em.</div>
+                            <div class="info-row"><strong>Email:</strong> info@maximont.hu</div>
+                        </div>
+                    </div>
+
+                    <div class="privacy-section">
+                        <h3>Kezelt adatok</h3>
+                        <ul>
+                            <li>Név (vezetéknév, keresztnév)</li>
+                            <li>E-mail cím</li>
+                            <li>Telefonszám</li>
+                            <li>Bejelentés tartalma</li>
+                        </ul>
+                    </div>
+
+                    <div class="privacy-section">
+                        <h3>Adatkezelés időtartama</h3>
+                        <p>A bejelentés lezárásától számított 5 év.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+.whistleblowing-content { max-width: 900px; margin: 0 auto; }
+.wb-navigation { display: flex; background-color: var(--bg-secondary, #f8f9fa); border-radius: 10px; padding: 5px; margin-bottom: 30px; gap: 5px; }
+.wb-nav-btn { flex: 1; padding: 15px 20px; background: none; border: none; border-radius: 8px; cursor: pointer; transition: all 0.3s ease; display: flex; align-items: center; justify-content: center; gap: 10px; font-weight: 500; color: var(--text-secondary, #666); }
+.wb-nav-btn:hover { background-color: var(--card-bg, #ffffff); color: var(--primary-color); }
+.wb-nav-btn.active { background-color: var(--primary-color); color: white; }
+.wb-tab { display: none; }
+.wb-tab.active { display: block; }
+.wb-intro { margin-bottom: 40px; text-align: center; }
+.intro-image img { width: 100%; border-radius: 10px; }
+.wb-sections { display: grid; gap: 25px; }
+.wb-section { background-color: var(--card-bg, #ffffff); border-radius: 10px; padding: 25px; border: 1px solid var(--border-color, #e9ecef); }
+.section-header { display: flex; align-items: center; gap: 15px; margin-bottom: 20px; }
+.section-icon { width: 50px; height: 50px; background-color: var(--primary-color); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; }
+.wb-footer { 
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color)) !important; 
+    color: white !important; 
+    padding: 30px; 
+    border-radius: 15px; 
+    margin-top: 40px; 
+    text-align: center; 
+}
+
+.wb-footer p {
+    color: white !important;
+}
+
+.wb-footer .signature p {
+    color: rgba(255,255,255,0.9) !important;
+}
+
+/* Sötét téma javítások a visszaélés-bejelentés oldalon */
+[data-theme="dark"] .wb-footer {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: white;
+}
+
+[data-theme="dark"] .wb-footer p {
+    color: white;
+}
+
+[data-theme="dark"] .wb-footer .signature p {
+    color: rgba(255,255,255,0.9);
+}
+.alert { padding: 15px 20px; border-radius: 8px; margin: 20px 0; display: flex; gap: 15px; }
+.alert-info { background-color: rgba(52, 152, 219, 0.1); border: 1px solid rgba(52, 152, 219, 0.3); color: #2980b9; }
+.whistleblowing-form { background-color: var(--card-bg, #ffffff); padding: 30px; border-radius: 15px; border: 1px solid var(--border-color, #e9ecef); }
+.form-section { margin-bottom: 30px; padding-bottom: 25px; border-bottom: 1px solid var(--border-color, #e9ecef); }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.form-group { margin-bottom: 20px; }
+.form-control { width: 100%; padding: 12px 15px; border: 1px solid var(--input-border, #ced4da); border-radius: 8px; }
+.privacy-content { background-color: var(--card-bg, #ffffff); padding: 30px; border-radius: 15px; }
+.info-box { background-color: var(--bg-secondary, #f8f9fa); padding: 20px; border-radius: 8px; margin: 15px 0; }
+@media (max-width: 768px) { .wb-navigation { flex-direction: column; } .wb-intro { grid-template-columns: 1fr; } .form-row { grid-template-columns: 1fr; } }
+</style>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const navBtns = document.querySelectorAll('.wb-nav-btn');
+    const tabs = document.querySelectorAll('.wb-tab');
+    
+    navBtns.forEach(btn => {
+        btn.addEventListener('click', function() {
+            const targetTab = this.getAttribute('data-tab');
+            navBtns.forEach(b => b.classList.remove('active'));
+            tabs.forEach(t => t.classList.remove('active'));
+            this.classList.add('active');
+            document.getElementById(targetTab + '-tab').classList.add('active');
+        });
+    });
+});
+</script>

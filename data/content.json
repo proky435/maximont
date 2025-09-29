@@ -1,0 +1,80 @@
+{
+  "hero": {
+    "title": "Precizitás és megbízhatóság az ipari kivitelezésben",
+    "subtitle": "Acélszerkezetek gyártása, technológiai csőszerelés és minősített hegesztés Európa-szerte, 2006 óta.",
+    "cta": "Projektem van, ajánlatot kérek"
+  },
+  "services": {
+    "title": "Szolgáltatásaink, amelyekre építhet",
+    "items": [
+      {
+        "title": "Acélszerkezet-gyártás és szerelés",
+        "description": "Egyedi acélszerkezetek gyártása a legmodernebb technológiával, a tervezéstől a helyszíni telepítésig. Pontosság, amely időt és költséget takarít meg Önnek.",
+        "button": "Tovább a részletekre",
+        "slug": "acelszerkezet"
+      },
+      {
+        "title": "Technológiai csőszerelés",
+        "description": "Ipari létesítmények komplex csőrendszereinek professzionális kivitelezése. Magasan képzett szakembereink garantálják a biztonságos és hatékony működést.",
+        "button": "Részletek a csőszerelésről",
+        "slug": "csoszereles"
+      },
+      {
+        "title": "Minősített hegesztési munkák",
+        "description": "A legszigorúbb nemzetközi szabványoknak megfelelő hegesztési megoldások. Szakértelmünk a garancia a tartós és hibátlan kötésekre.",
+        "button": "Tudjon meg többet",
+        "slug": "hegesztes"
+      }
+    ]
+  },
+  "advantages": {
+    "title": "A Maximont előny",
+    "items": [
+      {
+        "title": "Több mint 15 év tapasztalat",
+        "description": "Stabil, megbízható partner a legösszetettebb projektekben is."
+      },
+      {
+        "title": "Nemzetközi projektrutin",
+        "description": "Otthonosan mozgunk az európai piacokon, ismerjük a helyi előírásokat."
+      },
+      {
+        "title": "Magasan képzett szakembergárda",
+        "description": "Több mint 140 minősített hegesztő, csőszerelő és lakatos áll készen a bevetésre."
+      },
+      {
+        "title": "Minőség és biztonság",
+        "description": "Minden munkafolyamatunkat a legmagasabb ipari szabványok szerint végezzük."
+      }
+    ]
+  },
+  "references": {
+    "title": "Büszkeségeink: Projektek, amelyek magukért beszélnek",
+    "cta": "Összes projekt megtekintése"
+  },
+  "about": {
+    "title": "A sikerünk titka: a csapatunk",
+    "paragraphs": [
+      "A Maximont Kft. 2006-ban alakult azzal a céllal, hogy a magasan képzett magyar szakértelmet a nemzetközi ipari piac szolgálatába állítsa. Azóta is töretlenül hiszünk abban, hogy a minőségi munka, a rugalmasság és a megbízhatóság a hosszú távú partnerségek alapja. Cégünk 100%-ban magyar tulajdonú, és büszkék vagyunk a gyökereinkre, miközben a legmodernebb európai technológiákat alkalmazzuk.",
+      "Küldetésünk, hogy minden projektet a legmagasabb szakmai színvonalon, a határidők és a költségkeret tiszteletben tartásával valósítsunk meg. Olyan értéket teremtünk, amelyre partnereink biztonsággal építhetnek – szó szerint és átvitt értelemben is."
+    ],
+    "stats": {
+      "founded": "2006",
+      "employees": "140+",
+      "projects": "250+",
+      "countries": "10+"
+    }
+  },
+  "career": {
+    "title": "Csatlakozzon egy profi csapathoz!",
+    "description": "A Maximont Kft.-nél hiszünk abban, hogy a folyamatos fejlődés kulcsa a szakképzett és motivált kollégákban rejlik. Versenyképes juttatási csomagot, stabil hátteret és változatos, kihívást jelentő projekteket kínálunk Európa-szerte. Ha Ön is elkötelezett a minőségi munka iránt, és szeretne egy dinamikus csapat tagja lenni, tekintse meg aktuális állásajánlatainkat!"
+  },
+  "contact": {
+    "title": "Vegye fel velünk a kapcsolatot!",
+    "description": "Készen állunk, hogy megvitassuk következő projektjének részleteit. Kérjen ajánlatot, vagy tegye fel kérdéseit szakértő kollégáinknak.",
+    "phone": "+36 30 123 4567",
+    "email": "info@maximont.hu",
+    "address": "1234 Budapest, Ipari út 12.",
+    "workshop": "5678 Debrecen, Gyártó köz 34."
+  }
+}

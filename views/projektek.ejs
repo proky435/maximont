@@ -1,0 +1,70 @@
+<!-- Projects Page -->
+<section class="page-header">
+    <div class="container">
+        <div class="breadcrumb">
+            <a href="/">Főoldal</a>
+            <span>/</span>
+            <span>Projektek</span>
+        </div>
+        <h1 class="page-title">Projektek, amelyekre büszkék vagyunk</h1>
+        <p class="page-subtitle">Tekintse meg referenciáinkat és győződjön meg szakértelmünkről</p>
+    </div>
+</section>
+
+<section class="projects-filter section">
+    <div class="container">
+        <div class="filter-buttons">
+            <a href="/projektek" class="filter-btn <%= selectedCategory === 'minden' ? 'active' : '' %>">
+                Minden
+            </a>
+            <a href="/projektek?kategoria=acélszerkezet" class="filter-btn <%= selectedCategory === 'acélszerkezet' ? 'active' : '' %>">
+                Acélszerkezet
+            </a>
+            <a href="/projektek?kategoria=csőszerelés" class="filter-btn <%= selectedCategory === 'csőszerelés' ? 'active' : '' %>">
+                Csőszerelés
+            </a>
+            <a href="/projektek?kategoria=hegesztés" class="filter-btn <%= selectedCategory === 'hegesztés' ? 'active' : '' %>">
+                Hegesztés
+            </a>
+        </div>
+    </div>
+</section>
+
+<section class="projects-gallery section">
+    <div class="container">
+        <div class="projects-grid">
+            <% projects.forEach(project => { %>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="<%= project.kepUrl %>" alt="<%= project.nev %>" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <span class="project-year"><%= project.ev %></span>
+                                <span class="project-location"><%= project.helyszin %></span>
+                            </div>
+                            <a href="/projektek/<%= project.id %>" class="btn btn-primary">Részletek</a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category"><%= project.kategoria %></span>
+                        <h3 class="project-title"><%= project.nev %></h3>
+                        <p class="project-description">
+                            <%= project.leiras.substring(0, 100) %>...
+                        </p>
+                        <a href="/projektek/<%= project.id %>" class="project-link">
+                            Projekt részletei <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            <% }); %>
+        </div>
+        
+        <% if (projects.length === 0) { %>
+            <div class="no-projects">
+                <h3>Nincs projekt a kiválasztott kategóriában</h3>
+                <p>Próbálja meg egy másik kategóriát, vagy tekintse meg az összes projektünket.</p>
+                <a href="/projektek" class="btn btn-primary">Összes projekt</a>
+            </div>
+        <% } %>
+    </div>
+</section>

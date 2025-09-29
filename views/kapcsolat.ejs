@@ -1,0 +1,136 @@
+<!-- Contact Page -->
+<section class="page-header">
+    <div class="container">
+        <div class="breadcrumb">
+            <a href="/">Főoldal</a>
+            <span>/</span>
+            <span>Kapcsolat</span>
+        </div>
+        <h1 class="page-title"><%= content.title %></h1>
+        <p class="page-subtitle"><%= content.description %></p>
+    </div>
+</section>
+
+<% if (message) { %>
+    <div class="message-banner <%= message.type %>">
+        <div class="container">
+            <p><%= message.text %></p>
+        </div>
+    </div>
+<% } %>
+
+<section class="contact-content section">
+    <div class="container">
+        <div class="contact-grid">
+            <div class="contact-info">
+                <h2>Elérhetőségek</h2>
+                
+                <div class="contact-items">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Telefon</h4>
+                            <p><a href="tel:<%= content.phone %>"><%= content.phone %></a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>E-mail</h4>
+                            <p><a href="mailto:<%= content.email %>"><%= content.email %></a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Székhely</h4>
+                            <p><%= content.address %></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-industry"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Telephely</h4>
+                            <p><%= content.workshop %></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="contact-form-wrapper">
+                <h2>Kapcsolatfelvételi űrlap</h2>
+                
+                <form class="contact-form" method="POST" action="/kapcsolat">
+                    <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="nev">Név *</label>
+                            <input type="text" id="nev" name="nev" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="cegnev">Cégnév</label>
+                            <input type="text" id="cegnev" name="cegnev">
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">E-mail cím *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="telefon">Telefonszám</label>
+                            <input type="tel" id="telefon" name="telefon">
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="targy">Üzenet tárgya *</label>
+                        <select id="targy" name="targy" required>
+                            <option value="">Válasszon...</option>
+                            <option value="Ajánlatkérés">Ajánlatkérés</option>
+                            <option value="Általános érdeklődés">Általános érdeklődés</option>
+                            <option value="Karrier">Karrier</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="uzenet">Üzenet szövege *</label>
+                        <textarea id="uzenet" name="uzenet" rows="6" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-large">
+                        Üzenet elküldése
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="map-section">
+    <div class="map-container">
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2695.5234567890123!2d19.040235915674!3d47.497912979184!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDfCsDI5JzUyLjUiTiAxOcKwMDInMjUuNyJF!5e0!3m2!1shu!2shu!4v1234567890123!5m2!1shu!2shu"
+            width="100%" 
+            height="400" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </div>
+</section>

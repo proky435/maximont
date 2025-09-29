@@ -1,0 +1,542 @@
+/* Sötét téma CSS */
+
+/* Alapértelmezett (világos) téma változók */
+:root {
+  --bg-color: #ffffff;
+  --bg-secondary: #f8f9fa;
+  --bg-tertiary: #e9ecef;
+  --text-color: #333333;
+  --text-secondary: #666666;
+  --text-muted: #999999;
+  --border-color: #dee2e6;
+  --shadow-color: rgba(0, 0, 0, 0.1);
+  --shadow-hover: rgba(0, 0, 0, 0.15);
+  --card-bg: #ffffff;
+  --input-bg: #ffffff;
+  --input-border: #ced4da;
+  --navbar-bg: rgba(255, 255, 255, 0.95);
+  --footer-bg: #2c3e50;
+}
+
+/* Sötét téma változók */
+[data-theme="dark"] {
+  --bg-color: #1a1a1a;
+  --bg-secondary: #2d2d2d;
+  --bg-tertiary: #404040;
+  --text-color: #e0e0e0;
+  --text-secondary: #b0b0b0;
+  --text-muted: #888888;
+  --border-color: #404040;
+  --shadow-color: rgba(0, 0, 0, 0.3);
+  --shadow-hover: rgba(0, 0, 0, 0.4);
+  --card-bg: #2d2d2d;
+  --input-bg: #404040;
+  --input-border: #555555;
+  --navbar-bg: rgba(26, 26, 26, 0.95);
+  --footer-bg: #1a1a1a;
+}
+
+/* Alapvető elemek */
+[data-theme="dark"] body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+[data-theme="dark"] .page-content,
+[data-theme="dark"] .section {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+[data-theme="dark"] .section-gray {
+  background-color: var(--bg-secondary);
+}
+
+/* Navigáció */
+[data-theme="dark"] .header {
+  background-color: var(--navbar-bg);
+  border-bottom: 1px solid var(--border-color);
+}
+
+[data-theme="dark"] .nav-link {
+  color: var(--text-color);
+}
+
+[data-theme="dark"] .nav-link:hover {
+  color: var(--primary-color);
+}
+
+[data-theme="dark"] .dropdown-menu {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+}
+
+[data-theme="dark"] .dropdown-link {
+  color: var(--text-color);
+}
+
+[data-theme="dark"] .dropdown-link:hover {
+  background-color: var(--bg-secondary);
+  color: var(--primary-color);
+}
+
+/* Kapcsolat CTA javítása */
+[data-theme="dark"] .contact-cta {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: white;
+    text-align: center;
+}
+
+[data-theme="dark"] .contact-cta h2 {
+    color: white;
+    border-bottom: 2px solid rgba(255,255,255,0.3);
+    margin-bottom: 20px;
+}
+
+[data-theme="dark"] .contact-cta p {
+    color: rgba(255,255,255,0.9);
+    margin-bottom: 25px;
+    font-size: 1.1rem;
+}
+
+[data-theme="dark"] .contact-cta .btn {
+    background-color: var(--bg-color);
+    color: white;
+    border: 2px solid white;
+    padding: 12px 30px;
+    font-weight: 600;
+}
+
+[data-theme="dark"] .contact-cta .btn:hover {
+    background-color: white;
+    color: var(--primary-color);
+    transform: translateY(-2px);
+}
+
+/* Impresszum CTA javítása */
+[data-theme="dark"] .cta-buttons .btn {
+    background-color: var(--bg-color);
+    color: white;
+    border: 2px solid white;
+    padding: 12px 25px;
+    font-weight: 600;
+}
+
+[data-theme="dark"] .cta-buttons .btn:hover {
+    background-color: white;
+    color: var(--primary-color);
+    border-color: white;
+}
+
+[data-theme="dark"] .cta-buttons .btn-outline {
+    background-color: transparent;
+    color: white;
+    border-color: white;
+}
+
+[data-theme="dark"] .cta-buttons .btn-outline:hover {
+    background-color: white;
+    color: var(--primary-color);
+}
+
+/* Kapcsolat oldal űrlap javítása */
+[data-theme="dark"] .contact-form {
+    background-color: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+}
+
+[data-theme="dark"] .contact-form .form-control {
+    background-color: var(--bg-tertiary);
+    border: 1px solid var(--border-color);
+    color: var(--text-color);
+}
+
+[data-theme="dark"] .contact-form .form-control:focus {
+    background-color: var(--bg-tertiary);
+    border-color: var(--primary-color);
+    color: var(--text-color);
+}
+
+[data-theme="dark"] .contact-form .form-control::placeholder {
+    color: var(--text-muted);
+}
+
+[data-theme="dark"] .contact-form select.form-control {
+    background-color: var(--bg-tertiary);
+    color: var(--text-color);
+}
+
+[data-theme="dark"] .contact-form select.form-control option {
+    background-color: var(--bg-tertiary);
+    color: var(--text-color);
+}
+
+/* Globális contact-cta javítások minden oldalon - világos és sötét téma */
+.contact-cta {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color)) !important;
+    color: white !important;
+}
+
+.contact-cta h2 {
+    color: white !important;
+}
+
+.contact-cta p {
+    color: rgba(255,255,255,0.9) !important;
+}
+
+.contact-cta .btn {
+    background-color: white !important;
+    color: var(--primary-color) !important;
+    border: none !important;
+}
+
+.contact-cta .btn:hover {
+    background-color: rgba(255,255,255,0.9) !important;
+    color: var(--primary-color) !important;
+}
+
+/* Sötét téma specifikus javítások */
+[data-theme="dark"] .contact-cta .btn {
+    background-color: var(--bg-color) !important;
+    color: white !important;
+    border: 2px solid white !important;
+}
+
+[data-theme="dark"] .contact-cta .btn:hover {
+    background-color: white !important;
+    color: var(--primary-color) !important;
+}
+
+/* Visszaélés-bejelentés footer javítás - világos és sötét téma */
+.wb-footer {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color)) !important;
+    color: white !important;
+}
+
+.wb-footer p {
+    color: white !important;
+}
+
+.wb-footer .signature p {
+    color: rgba(255,255,255,0.9) !important;
+}
+
+/* Tanúsítványok oldal javítások */
+[data-theme="dark"] .quality-policy {
+    background: var(--bg-secondary) !important;
+    color: var(--text-color) !important;
+}
+
+[data-theme="dark"] .policy-content h3 {
+    color: var(--primary-color) !important;
+}
+
+[data-theme="dark"] .policy-content p {
+    color: var(--text-color) !important;
+}
+
+[data-theme="dark"] .qualification-card {
+    background: var(--card-bg) !important;
+    color: var(--text-color) !important;
+}
+
+[data-theme="dark"] .qualification-card h3 {
+    color: var(--primary-color) !important;
+}
+
+[data-theme="dark"] .qualification-card p {
+    color: var(--text-color) !important;
+}
+
+[data-theme="dark"] .validity {
+    background: var(--bg-secondary) !important;
+    color: var(--text-color) !important;
+}
+
+[data-theme="dark"] .intro-section h2,
+[data-theme="dark"] .content-section h2 {
+    color: var(--text-color) !important;
+}
+
+[data-theme="dark"] .intro-section p {
+    color: var(--text-color) !important;
+}
+
+[data-theme="dark"] .cta-section {
+    background: var(--bg-secondary) !important;
+}
+
+/* Tanúsítványok CTA szekció globális javítás */
+.cta-section {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color)) !important;
+    color: white !important;
+}
+
+.cta-content h2 {
+    color: white !important;
+}
+
+.cta-content p {
+    color: rgba(255,255,255,0.9) !important;
+}
+
+.cta-content .btn {
+    background-color: white !important;
+    color: var(--primary-color) !important;
+}
+
+/* Sötét téma specifikus CTA javítások */
+[data-theme="dark"] .cta-section {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color)) !important;
+}
+
+[data-theme="dark"] .cta-content .btn {
+    background-color: var(--bg-color) !important;
+    color: white !important;
+    border: 2px solid white !important;
+}
+
+[data-theme="dark"] .cta-content .btn:hover {
+    background-color: white !important;
+    color: var(--primary-color) !important;
+}
+
+.header-controls {
+  display: flex;
+  align-items: center;
+}
+
+/* Kártyák és komponensek */
+[data-theme="dark"] .service-card,
+[data-theme="dark"] .feature-card,
+[data-theme="dark"] .qualification-card,
+[data-theme="dark"] .certificate-item,
+[data-theme="dark"] .project-card {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  box-shadow: 0 4px 6px var(--shadow-color);
+}
+
+[data-theme="dark"] .service-card:hover,
+[data-theme="dark"] .feature-card:hover,
+[data-theme="dark"] .qualification-card:hover,
+[data-theme="dark"] .project-card:hover {
+  box-shadow: 0 8px 25px var(--shadow-hover);
+  transform: translateY(-5px);
+}
+
+/* Timeline */
+[data-theme="dark"] .timeline-content {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+}
+
+/* Űrlapok */
+[data-theme="dark"] .form-group input,
+[data-theme="dark"] .form-group textarea,
+[data-theme="dark"] .form-group select {
+  background-color: var(--input-bg);
+  border: 1px solid var(--input-border);
+  color: var(--text-color);
+}
+
+[data-theme="dark"] .form-group input:focus,
+[data-theme="dark"] .form-group textarea:focus,
+[data-theme="dark"] .form-group select:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.2);
+}
+
+[data-theme="dark"] .form-group label {
+  color: var(--text-color);
+}
+
+/* Footer */
+[data-theme="dark"] .footer {
+  background-color: var(--footer-bg);
+  border-top: 1px solid var(--border-color);
+}
+
+[data-theme="dark"] .footer-links a {
+  color: var(--text-secondary);
+}
+
+[data-theme="dark"] .footer-links a:hover {
+  color: var(--primary-color);
+}
+
+[data-theme="dark"] .footer-description {
+  color: var(--text-secondary);
+}
+
+/* Táblázatok */
+[data-theme="dark"] table {
+  background-color: var(--card-bg);
+  color: var(--text-color);
+}
+
+[data-theme="dark"] th {
+  background-color: var(--bg-secondary);
+  border-bottom: 2px solid var(--border-color);
+}
+
+[data-theme="dark"] td {
+  border-bottom: 1px solid var(--border-color);
+}
+
+[data-theme="dark"] tr:hover {
+  background-color: var(--bg-secondary);
+}
+
+/* Szöveg színek */
+[data-theme="dark"] h1,
+[data-theme="dark"] h2,
+[data-theme="dark"] h3,
+[data-theme="dark"] h4,
+[data-theme="dark"] h5,
+[data-theme="dark"] h6 {
+  color: var(--text-color);
+}
+
+[data-theme="dark"] p {
+  color: var(--text-secondary);
+}
+
+[data-theme="dark"] .text-muted {
+  color: var(--text-muted) !important;
+}
+
+/* Hero szekció */
+[data-theme="dark"] .hero-overlay {
+  background: linear-gradient(
+    135deg,
+    rgba(26, 26, 26, 0.8) 0%,
+    rgba(45, 45, 45, 0.6) 100%
+  );
+}
+
+/* Statisztikák */
+[data-theme="dark"] .quality-stats {
+  background: linear-gradient(135deg, 
+    rgba(52, 152, 219, 0.9), 
+    rgba(155, 89, 182, 0.9)
+  );
+}
+
+/* Alert üzenetek */
+[data-theme="dark"] .alert {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  color: var(--text-color);
+}
+
+[data-theme="dark"] .alert-success {
+  background-color: rgba(40, 167, 69, 0.1);
+  border-color: rgba(40, 167, 69, 0.3);
+  color: #28a745;
+}
+
+[data-theme="dark"] .alert-error {
+  background-color: rgba(220, 53, 69, 0.1);
+  border-color: rgba(220, 53, 69, 0.3);
+  color: #dc3545;
+}
+
+/* Breadcrumb */
+[data-theme="dark"] .breadcrumb {
+  background-color: var(--bg-secondary);
+}
+
+[data-theme="dark"] .breadcrumb-item a {
+  color: var(--text-secondary);
+}
+
+/* Scrollbar */
+[data-theme="dark"] ::-webkit-scrollbar {
+  width: 8px;
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-track {
+  background: var(--bg-secondary);
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 4px;
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
+
+/* Animációk */
+[data-theme="dark"] * {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .theme-toggle {
+    width: 35px;
+    height: 35px;
+    margin-right: 10px;
+  }
+  
+  .header-controls {
+    gap: 10px;
+  }
+}
+
+/* Speciális elemek */
+[data-theme="dark"] .page-header {
+  background: linear-gradient(135deg, 
+    rgba(26, 26, 26, 0.9), 
+    rgba(45, 45, 45, 0.8)
+  );
+}
+
+[data-theme="dark"] .cta-section {
+  background-color: var(--bg-secondary);
+}
+
+[data-theme="dark"] .intro-section {
+  background-color: var(--bg-color);
+}
+
+[data-theme="dark"] .content-section {
+  background-color: var(--bg-color);
+}
+
+/* Hover effektek javítása sötét témában */
+[data-theme="dark"] .btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px var(--shadow-hover);
+}
+
+[data-theme="dark"] .social-link:hover {
+  background-color: var(--primary-color);
+  color: white;
+}
+
+/* Cookie banner */
+[data-theme="dark"] .cookie-banner {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  color: var(--text-color);
+}
+
+/* Modal */
+[data-theme="dark"] .modal-content {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+}
+
+[data-theme="dark"] .modal-header {
+  border-bottom: 1px solid var(--border-color);
+}
+
+[data-theme="dark"] .modal-footer {
+  border-top: 1px solid var(--border-color);
+}
