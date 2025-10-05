@@ -1,3 +1,14 @@
+/* CSS változók */
+:root {
+    --primary-color: #2563eb;
+    --secondary-color: #1d4ed8;
+    --text-color: #1f2937;
+    --text-secondary: #6b7280;
+    --bg-color: #ffffff;
+    --card-bg: #ffffff;
+    --border-color: #e5e7eb;
+}
+
 /* Reset and Base Styles */
 * {
     margin: 0;
@@ -176,7 +187,8 @@ p {
     list-style: none;
 }
 
-.dropdown:hover .dropdown-menu {
+.dropdown:hover .dropdown-menu,
+.dropdown.active .dropdown-menu {
     opacity: 1;
     visibility: visible;
     transform: translateY(0);
@@ -184,10 +196,15 @@ p {
 
 .dropdown-link {
     display: block;
-    padding: 0.5rem 1rem;
+    padding: 0.75rem 1rem;
     text-decoration: none;
     color: #333;
     transition: background-color 0.3s ease;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.dropdown-link:last-child {
+    border-bottom: none;
 }
 
 .dropdown-link:hover {
@@ -560,28 +577,6 @@ p {
     color: white;
 }
 
-.contact-details h4 {
-    margin-bottom: 0.5rem;
-    color: #1f2937;
-}
-
-.contact-details a {
-    color: #2563eb;
-    text-decoration: none;
-}
-
-.contact-form {
-    background-color: #f8fafc;
-    padding: 2rem;
-    border-radius: 12px;
-}
-
-.form-row {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 1rem;
-}
-
 .form-group {
     margin-bottom: 1.5rem;
 }
@@ -870,6 +865,36 @@ p {
         display: flex;
     }
 
+    .dropdown-menu {
+        position: static;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+        box-shadow: none;
+        background-color: transparent;
+        margin-top: 0;
+        border-radius: 0;
+        padding: 0;
+        border: none;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease;
+    }
+
+    .dropdown.active .dropdown-menu {
+        max-height: 200px;
+    }
+
+    .dropdown-link {
+        padding: 0.75rem 1.5rem;
+        border-bottom: 1px solid rgba(255,255,255,0.1);
+        background-color: rgba(255,255,255,0.05);
+    }
+
+    .dropdown-link:last-child {
+        border-bottom: none;
+    }
+
     .hero-title {
         font-size: 2.5rem;
     }
@@ -905,4 +930,58 @@ p {
         flex-direction: column;
         gap: 0.5rem;
     }
+}
+
+/* GLOBÁLIS JAVÍTÁSOK - Új oldalak ikonok és szövegek */
+
+/* Ikonok javítása - világos témában fehér a kék háttéren */
+.point-icon,
+.standard-icon,
+.vision-icon,
+.value-icon,
+.timeline-marker,
+.service-icon,
+.advantage-icon,
+.qualification-icon,
+.policy-icon {
+    color: white !important;
+    background-color: var(--primary-color) !important;
+}
+
+/* Conclusion és stats section szövegek - mindig fehér kék háttéren */
+.conclusion-content h2,
+.conclusion-content p,
+.stats-section h2,
+.stat-number,
+.stat-label {
+    color: white !important;
+}
+
+/* Stats section háttér */
+.stats-section {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color)) !important;
+    color: white !important;
+}
+
+/* Referencia szövegek javítása világos témában */
+.reference-content p {
+    color: #333 !important;
+}
+
+.reference-title .country {
+    color: #666 !important;
+}
+
+/* Rólunk oldal stats szekció javítása */
+.company-stats .section-title,
+.company-stats .stat-number,
+.company-stats .stat-label {
+    color: #333 !important;
+}
+
+/* Sötét témában a stats szövegek világosak */
+[data-theme="dark"] .company-stats .section-title,
+[data-theme="dark"] .company-stats .stat-number,
+[data-theme="dark"] .company-stats .stat-label {
+    color: var(--text-color) !important;
 }

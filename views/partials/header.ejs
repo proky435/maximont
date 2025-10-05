@@ -32,8 +32,17 @@
                     <li class="nav-item">
                         <a href="/tanusitvanyok" class="nav-link">Tanúsítványok</a>
                     </li>
-                    <li class="nav-item">
-                        <a href="/rolunk" class="nav-link">Rólunk</a>
+                    <li class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle">
+                            Rólunk
+                            <i class="fas fa-chevron-down"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a href="/rolunk" class="dropdown-link">Cégbemutatás</a></li>
+                            <li><a href="/jovokep" class="dropdown-link">Jövőkép</a></li>
+                            <li><a href="/ebkm-politika" class="dropdown-link">EBKM Politika</a></li>
+                            <li><a href="/referenciak" class="dropdown-link">Referenciák</a></li>
+                        </ul>
                     </li>
                     <li class="nav-item">
                         <a href="/karrier" class="nav-link">Karrier</a>
@@ -46,19 +55,19 @@
                 <div class="nav-cta">
                     <a href="/kapcsolat" class="btn btn-primary">Ajánlatot kérek</a>
                 </div>
+            </div>
+            
+            <div class="header-controls">
+                <button class="theme-toggle" id="themeToggle" aria-label="Téma váltás">
+                    <i class="fas fa-moon" id="themeIcon"></i>
+                </button>
                 
-                <div class="header-controls">
-                    <button class="theme-toggle" id="themeToggle" aria-label="Téma váltás">
-                        <i class="fas fa-moon" id="themeIcon"></i>
-                    </button>
-                    
-                    <div class="mobile-menu-toggle">
-                        <span></span>
-                        <span></span>
-                        <span></span>
-                    </div>
+                <div class="nav-toggle" id="nav-toggle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
                 </div>
-            </nav>
+            </div>
         </div>
-    </div>
+    </nav>
 </header>

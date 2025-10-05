@@ -251,6 +251,27 @@ app.get('/rolunk', (req, res) => {
   });
 });
 
+app.get('/jovokep', (req, res) => {
+  res.render('layout', {
+    template: 'jovokep',
+    title: 'Jövőkép - Maximont Kft.'
+  });
+});
+
+app.get('/ebkm-politika', (req, res) => {
+  res.render('layout', {
+    template: 'ebkm-politika',
+    title: 'EBKM Politika - Maximont Kft.'
+  });
+});
+
+app.get('/referenciak', (req, res) => {
+  res.render('layout', {
+    template: 'referenciak',
+    title: 'Referenciák - Maximont Kft.'
+  });
+});
+
 app.get('/karrier', (req, res) => {
   const content = loadData('content.json');
   const jobs = loadData('jobs.json');
